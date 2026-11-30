@@ -1,9 +1,9 @@
 {
-  "version": "1.9.5",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.5/Mochi-and-Friends-v1.9.5.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.5/Mochi-and-Friends-v1.9.5.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.5/Mochi-and-Friends-v1.9.5.dmg",
-  "notes": "Fixed oversized dust/burst/Zzz particles in OverlayView.swift and expanded the overlay window across all connected monitors so both the pet and floating HUD move freely across screens with a 3% outer border",
-  "release_notes": "Fixed oversized dust/burst/Zzz particles in OverlayView.swift and expanded the overlay window across all connected monitors so both the pet and floating HUD move freely across screens with a 3% outer border",
+  "version": "1.9.6",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.6/Mochi-and-Friends-v1.9.6.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.6/Mochi-and-Friends-v1.9.6.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.6/Mochi-and-Friends-v1.9.6.dmg",
+  "notes": "Wired in-app Update button directly to detached DMG SelfUpdateInstaller (auto-download, verify SHA-256, quit, replace /Applications/Mochi and Friends.app, and relaunch)",
+  "release_notes": "Wired in-app Update button directly to detached DMG SelfUpdateInstaller (auto-download, verify SHA-256, quit, replace /Applications/Mochi and Friends.app, and relaunch)",
   "sha256": "7b77fdf73dd7ed5ae6d488553cddd564072d0706db49d7fd13c893a32e1e4d99"
 }
