@@ -1,9 +1,9 @@
 {
-  "version": "1.9.4",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.4/Mochi-and-Friends-v1.9.4.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.4/Mochi-and-Friends-v1.9.4.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.4/Mochi-and-Friends-v1.9.4.dmg",
-  "notes": "Fixed oversized dust/puff bubbles and sleep Zzz particle signs so they scale proportionally to the pet",
-  "release_notes": "Fixed oversized dust/puff bubbles and sleep Zzz particle signs so they scale proportionally to the pet",
+  "version": "1.9.5",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.5/Mochi-and-Friends-v1.9.5.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.5/Mochi-and-Friends-v1.9.5.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.5/Mochi-and-Friends-v1.9.5.dmg",
+  "notes": "Fixed oversized dust/burst/Zzz particles in OverlayView.swift and expanded the overlay window across all connected monitors so both the pet and floating HUD move freely across screens with a 3% outer border",
+  "release_notes": "Fixed oversized dust/burst/Zzz particles in OverlayView.swift and expanded the overlay window across all connected monitors so both the pet and floating HUD move freely across screens with a 3% outer border",
   "sha256": "5146939bdae4cd0f6bfa4e4b90551e5e17f340bb02fe46107b30f6b7771c5993"
 }
