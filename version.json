@@ -5,5 +5,5 @@
   "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.7/Mochi-and-Friends-v1.9.7.dmg",
   "notes": "Added per-screen mirror overlay panels (MultiScreenMirrorManager) so both the pet and floating HUD cross seamlessly between external monitors even with macOS Displays have separate Spaces enabled",
   "release_notes": "Added per-screen mirror overlay panels (MultiScreenMirrorManager) so both the pet and floating HUD cross seamlessly between external monitors even with macOS Displays have separate Spaces enabled",
-  "sha256": "292a37afa1e3ba8b0929f63acc17041df2d885bbd1defa4d7a75757413c8349b"
+  "sha256": "79949f28269231bc431c5c2f36a000708c6d41207e0a59b73eb54c4c546318ba"
 }
