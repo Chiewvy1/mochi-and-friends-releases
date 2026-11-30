@@ -1,9 +1,9 @@
 {
-  "version": "1.8.9",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.8.9/Mochi-and-Friends-v1.8.9.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.8.9/Mochi-and-Friends-v1.8.9.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.8.9/Mochi-and-Friends-v1.8.9.dmg",
-  "notes": "Enabled working in-app auto-updater via public Chiewvy1/mochi-and-friends-releases (version.json + Universal .dmg, no expiration lock)",
-  "release_notes": "Enabled working in-app auto-updater via public Chiewvy1/mochi-and-friends-releases (version.json + Universal .dmg, no expiration lock)",
+  "version": "1.9.0",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.0/Mochi-and-Friends-v1.9.0.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.0/Mochi-and-Friends-v1.9.0.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.0/Mochi-and-Friends-v1.9.0.dmg",
+  "notes": "Upgraded Leo (Fluffy Royal Tabby) to V2 512px animation pack (22 clips / 176 frames including sprint, pounce, eat, happy, held, and drowsy) — Universal macOS build",
+  "release_notes": "Upgraded Leo (Fluffy Royal Tabby) to V2 512px animation pack (22 clips / 176 frames including sprint, pounce, eat, happy, held, and drowsy) — Universal macOS build",
   "sha256": "581f8b605ae9ea5d022e354669a4b078debc16d999805186de85c5b750a80dd7"
 }
