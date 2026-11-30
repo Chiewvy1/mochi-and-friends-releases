@@ -1,9 +1,9 @@
 {
-  "version": "1.9.6",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.6/Mochi-and-Friends-v1.9.6.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.6/Mochi-and-Friends-v1.9.6.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.6/Mochi-and-Friends-v1.9.6.dmg",
-  "notes": "Wired in-app Update button directly to detached DMG SelfUpdateInstaller (auto-download, verify SHA-256, quit, replace /Applications/Mochi and Friends.app, and relaunch)",
-  "release_notes": "Wired in-app Update button directly to detached DMG SelfUpdateInstaller (auto-download, verify SHA-256, quit, replace /Applications/Mochi and Friends.app, and relaunch)",
+  "version": "1.9.7",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.7/Mochi-and-Friends-v1.9.7.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.7/Mochi-and-Friends-v1.9.7.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.7/Mochi-and-Friends-v1.9.7.dmg",
+  "notes": "Added per-screen mirror overlay panels (MultiScreenMirrorManager) so both the pet and floating HUD cross seamlessly between external monitors even with macOS Displays have separate Spaces enabled",
+  "release_notes": "Added per-screen mirror overlay panels (MultiScreenMirrorManager) so both the pet and floating HUD cross seamlessly between external monitors even with macOS Displays have separate Spaces enabled",
   "sha256": "292a37afa1e3ba8b0929f63acc17041df2d885bbd1defa4d7a75757413c8349b"
 }
