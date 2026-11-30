@@ -1,9 +1,9 @@
 {
-  "version": "1.9.3",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.3/Mochi-and-Friends-v1.9.3.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.3/Mochi-and-Friends-v1.9.3.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.3/Mochi-and-Friends-v1.9.3.dmg",
-  "notes": "Fixed in-app self-updater with a detached background installer: downloads the new DMG, verifies SHA-256 and code signature, quits cleanly, replaces /Applications/Mochi and Friends.app, and relaunches automatically",
-  "release_notes": "Fixed in-app self-updater with a detached background installer: downloads the new DMG, verifies SHA-256 and code signature, quits cleanly, replaces /Applications/Mochi and Friends.app, and relaunches automatically",
+  "version": "1.9.4",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.4/Mochi-and-Friends-v1.9.4.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.4/Mochi-and-Friends-v1.9.4.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.4/Mochi-and-Friends-v1.9.4.dmg",
+  "notes": "Fixed oversized dust/puff bubbles and sleep Zzz particle signs so they scale proportionally to the pet",
+  "release_notes": "Fixed oversized dust/puff bubbles and sleep Zzz particle signs so they scale proportionally to the pet",
   "sha256": "5146939bdae4cd0f6bfa4e4b90551e5e17f340bb02fe46107b30f6b7771c5993"
 }
