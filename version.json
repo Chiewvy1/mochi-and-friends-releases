@@ -1,0 +1,8 @@
+{
+  "version": "1.8.9",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.8.9/Mochi-and-Friends-v1.8.9.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.8.9/Mochi-and-Friends-v1.8.9.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.8.9/Mochi-and-Friends-v1.8.9.dmg",
+  "notes": "Enabled working in-app auto-updater via public Chiewvy1/mochi-and-friends-releases (version.json + Universal .dmg, no expiration lock)",
+  "release_notes": "Enabled working in-app auto-updater via public Chiewvy1/mochi-and-friends-releases (version.json + Universal .dmg, no expiration lock)"
+}
