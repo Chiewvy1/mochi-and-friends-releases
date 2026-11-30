@@ -1,9 +1,9 @@
 {
-  "version": "1.9.8",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.8/Mochi-and-Friends-v1.9.8.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.8/Mochi-and-Friends-v1.9.8.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.8/Mochi-and-Friends-v1.9.8.dmg",
-  "notes": "Fixed secondary mirror panel resize bug so dragging the floating HUD and roaming across external monitors works seamlessly on macOS Separate Spaces",
-  "release_notes": "Fixed secondary mirror panel resize bug so dragging the floating HUD and roaming across external monitors works seamlessly on macOS Separate Spaces",
+  "version": "1.9.9",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.9/Mochi-and-Friends-v1.9.9.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.9/Mochi-and-Friends-v1.9.9.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.9/Mochi-and-Friends-v1.9.9.dmg",
+  "notes": "Automatically computes and publishes exact DMG SHA-256 into version.json alongside cross-monitor mirror support and zero-touch updates",
+  "release_notes": "Automatically computes and publishes exact DMG SHA-256 into version.json alongside cross-monitor mirror support and zero-touch updates",
   "sha256": "79d3e52e025b44578f00cf7546597879a43f1ab7390fe28ed10054fb85c4f02b"
 }
