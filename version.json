@@ -1,9 +1,9 @@
 {
-  "version": "1.9.1",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.1/Mochi-and-Friends-v1.9.1.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.1/Mochi-and-Friends-v1.9.1.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.1/Mochi-and-Friends-v1.9.1.dmg",
-  "notes": "Added multi-monitor arrangement support (1 screen: 3% all edges; 2-4+ screens: unified roaming with 3% outer edges), anti-disappear window guard, and local + GitHub diagnostic logging",
-  "release_notes": "Added multi-monitor arrangement support (1 screen: 3% all edges; 2-4+ screens: unified roaming with 3% outer edges), anti-disappear window guard, and local + GitHub diagnostic logging",
+  "version": "1.9.2",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.2/Mochi-and-Friends-v1.9.2.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.2/Mochi-and-Friends-v1.9.2.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.2/Mochi-and-Friends-v1.9.2.dmg",
+  "notes": "Improved pet realism: 6s speech bubble pause while standing still, 1-3 minute random activity intervals, low-energy sleep (<=5%) with drowsy recovery until >15%, and 00:00 midnight auto-sleep when energy <50% (overridable by owner)",
+  "release_notes": "Improved pet realism: 6s speech bubble pause while standing still, 1-3 minute random activity intervals, low-energy sleep (<=5%) with drowsy recovery until >15%, and 00:00 midnight auto-sleep when energy <50% (overridable by owner)",
   "sha256": "9c8fef03f5fdacebeaae06659df447e5b481cfd6f3e2e02b7d6283d36b0262fb"
 }
