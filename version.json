@@ -5,5 +5,5 @@
   "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.5/Mochi-and-Friends-v1.9.5.dmg",
   "notes": "Fixed oversized dust/burst/Zzz particles in OverlayView.swift and expanded the overlay window across all connected monitors so both the pet and floating HUD move freely across screens with a 3% outer border",
   "release_notes": "Fixed oversized dust/burst/Zzz particles in OverlayView.swift and expanded the overlay window across all connected monitors so both the pet and floating HUD move freely across screens with a 3% outer border",
-  "sha256": "5146939bdae4cd0f6bfa4e4b90551e5e17f340bb02fe46107b30f6b7771c5993"
+  "sha256": "7b77fdf73dd7ed5ae6d488553cddd564072d0706db49d7fd13c893a32e1e4d99"
 }
