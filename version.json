@@ -1,9 +1,9 @@
 {
-  "version": "1.9.7",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.7/Mochi-and-Friends-v1.9.7.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.7/Mochi-and-Friends-v1.9.7.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.7/Mochi-and-Friends-v1.9.7.dmg",
-  "notes": "Added per-screen mirror overlay panels (MultiScreenMirrorManager) so both the pet and floating HUD cross seamlessly between external monitors even with macOS Displays have separate Spaces enabled",
-  "release_notes": "Added per-screen mirror overlay panels (MultiScreenMirrorManager) so both the pet and floating HUD cross seamlessly between external monitors even with macOS Displays have separate Spaces enabled",
+  "version": "1.9.8",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.8/Mochi-and-Friends-v1.9.8.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.8/Mochi-and-Friends-v1.9.8.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.8/Mochi-and-Friends-v1.9.8.dmg",
+  "notes": "Fixed secondary mirror panel resize bug so dragging the floating HUD and roaming across external monitors works seamlessly on macOS Separate Spaces",
+  "release_notes": "Fixed secondary mirror panel resize bug so dragging the floating HUD and roaming across external monitors works seamlessly on macOS Separate Spaces",
   "sha256": "79949f28269231bc431c5c2f36a000708c6d41207e0a59b73eb54c4c546318ba"
 }
