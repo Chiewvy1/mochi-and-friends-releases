@@ -5,5 +5,5 @@
   "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.3/Mochi-and-Friends-v1.9.3.dmg",
   "notes": "Fixed in-app self-updater with a detached background installer: downloads the new DMG, verifies SHA-256 and code signature, quits cleanly, replaces /Applications/Mochi and Friends.app, and relaunches automatically",
   "release_notes": "Fixed in-app self-updater with a detached background installer: downloads the new DMG, verifies SHA-256 and code signature, quits cleanly, replaces /Applications/Mochi and Friends.app, and relaunches automatically",
-  "sha256": "440482a81368cc8521770128789bea5a710e85d0452c2d44eac8f34e24fd9a40"
+  "sha256": "5146939bdae4cd0f6bfa4e4b90551e5e17f340bb02fe46107b30f6b7771c5993"
 }
