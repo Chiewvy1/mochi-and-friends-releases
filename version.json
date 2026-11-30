@@ -1,9 +1,9 @@
 {
-  "version": "1.9.0",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.0/Mochi-and-Friends-v1.9.0.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.0/Mochi-and-Friends-v1.9.0.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.0/Mochi-and-Friends-v1.9.0.dmg",
-  "notes": "Upgraded Leo (Fluffy Royal Tabby) to V2 512px animation pack (22 clips / 176 frames including sprint, pounce, eat, happy, held, and drowsy) \u2014 Universal macOS build",
-  "release_notes": "Upgraded Leo (Fluffy Royal Tabby) to V2 512px animation pack (22 clips / 176 frames including sprint, pounce, eat, happy, held, and drowsy) \u2014 Universal macOS build",
+  "version": "1.9.1",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.1/Mochi-and-Friends-v1.9.1.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.1/Mochi-and-Friends-v1.9.1.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.1/Mochi-and-Friends-v1.9.1.dmg",
+  "notes": "Added multi-monitor arrangement support (1 screen: 3% all edges; 2-4+ screens: unified roaming with 3% outer edges), anti-disappear window guard, and local + GitHub diagnostic logging",
+  "release_notes": "Added multi-monitor arrangement support (1 screen: 3% all edges; 2-4+ screens: unified roaming with 3% outer edges), anti-disappear window guard, and local + GitHub diagnostic logging",
   "sha256": "92a1db19c072a7405cce31ac6156769abd938a910c87702eebf31525c48c1386"
 }
