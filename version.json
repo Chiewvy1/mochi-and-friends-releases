@@ -1,11 +1,11 @@
 {
-  "version": "1.9.15",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.15/Mochi-and-Friends-v1.9.15.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.15/Mochi-and-Friends-v1.9.15.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.15/Mochi-and-Friends-v1.9.15.dmg",
-  "notes": "Added full Windows edition with all pets, Thai speech bubbles, and automatic dual-platform updates",
-  "release_notes": "Added full Windows edition with all pets, Thai speech bubbles, and automatic dual-platform updates",
-  "sha256": "26168d871e0091fd0a0c35bd09485b79e140d3052e656fd84536c0c5f6eecac6",
+  "version": "1.9.16",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.16/Mochi-and-Friends-v1.9.16.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.16/Mochi-and-Friends-v1.9.16.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.16/Mochi-and-Friends-v1.9.16.dmg",
+  "notes": "Windows v1.9.16: Full game engine (Hunger/Energy/Happy/Bond, XP/Levels, Evolution, save.json), macOS-style dark glass HUD, right-click menu, crisp pixel art & smart speech bubbles",
+  "release_notes": "Windows v1.9.16: Full game engine (Hunger/Energy/Happy/Bond, XP/Levels, Evolution, save.json), macOS-style dark glass HUD, right-click menu, crisp pixel art & smart speech bubbles",
+  "sha256": "cb858cc5fdac477b8b28a7b9470c76f5624bc4f13d69016918632096146118f7",
   "win_version": "1.9.15",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.15/Mochi-and-Friends-v1.9.15-win-x64.exe",
   "win_sha256": "a3cfe7204b21aef65613273d42afeeba5d82b19e356ec3023d10bb1f1ea8907d"
