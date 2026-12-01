@@ -1,9 +1,9 @@
 {
-  "version": "1.9.19",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.19/Mochi-and-Friends-v1.9.19.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.19/Mochi-and-Friends-v1.9.19.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.19/Mochi-and-Friends-v1.9.19.dmg",
-  "notes": "Updated all Mayu animation assets (272 frames refreshed for baby, adult, and master)",
-  "release_notes": "Updated all Mayu animation assets (272 frames refreshed for baby, adult, and master)",
-  "sha256": "6bf9de1713f07e9448c26a2f244d4737884831fe29823ce31210a45132337258"
+  "version": "1.9.20",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.20/Mochi-and-Friends-v1.9.20.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.20/Mochi-and-Friends-v1.9.20.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.20/Mochi-and-Friends-v1.9.20.dmg",
+  "notes": "Fixed Work mode laptop layering (behind pet) and proportions on macOS and Windows",
+  "release_notes": "Fixed Work mode laptop layering (behind pet) and proportions on macOS and Windows",
+  "sha256": "4683585d533575c0513c9746b3257e9711ebadf7f413ad99392eec70f8c2138a"
 }
