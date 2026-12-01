@@ -1,9 +1,9 @@
 {
-  "version": "1.9.9",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.9/Mochi-and-Friends-v1.9.9.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.9/Mochi-and-Friends-v1.9.9.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.9/Mochi-and-Friends-v1.9.9.dmg",
-  "notes": "Automatically computes and publishes exact DMG SHA-256 into version.json alongside cross-monitor mirror support and zero-touch updates",
-  "release_notes": "Automatically computes and publishes exact DMG SHA-256 into version.json alongside cross-monitor mirror support and zero-touch updates",
+  "version": "1.9.10",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.10/Mochi-and-Friends-v1.9.10.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.10/Mochi-and-Friends-v1.9.10.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.10/Mochi-and-Friends-v1.9.10.dmg",
+  "notes": "All-screen per-monitor overlay panels so pet roaming and floating HUD dragging work seamlessly across every connected display",
+  "release_notes": "All-screen per-monitor overlay panels so pet roaming and floating HUD dragging work seamlessly across every connected display",
   "sha256": "9dfa41ebd409546952d6a8cde0653083b9a24f3da6432188a784c99b655e34cf"
 }
