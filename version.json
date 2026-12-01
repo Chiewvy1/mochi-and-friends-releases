@@ -5,5 +5,8 @@
   "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.15/Mochi-and-Friends-v1.9.15.dmg",
   "notes": "Added full Windows edition with all pets, Thai speech bubbles, and automatic dual-platform updates",
   "release_notes": "Added full Windows edition with all pets, Thai speech bubbles, and automatic dual-platform updates",
-  "sha256": "26168d871e0091fd0a0c35bd09485b79e140d3052e656fd84536c0c5f6eecac6"
+  "sha256": "26168d871e0091fd0a0c35bd09485b79e140d3052e656fd84536c0c5f6eecac6",
+  "win_version": "1.9.15",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.15/Mochi-and-Friends-v1.9.15-win-x64.exe",
+  "win_sha256": "a3cfe7204b21aef65613273d42afeeba5d82b19e356ec3023d10bb1f1ea8907d"
 }
