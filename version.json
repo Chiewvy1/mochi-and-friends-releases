@@ -1,9 +1,9 @@
 {
-  "version": "1.9.14",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.14/Mochi-and-Friends-v1.9.14.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.14/Mochi-and-Friends-v1.9.14.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.14/Mochi-and-Friends-v1.9.14.dmg",
-  "notes": "Added new free pet: Biscuit (บิสกิต) with 272 high-res frames and 50 Thai personality dialogue lines",
-  "release_notes": "Added new free pet: Biscuit (บิสกิต) with 272 high-res frames and 50 Thai personality dialogue lines",
-  "sha256": "d1105850aa0fb1af523eacd546aea7e3a85b6c28b582b5a76efd0293b1911c57"
+  "version": "1.9.15",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.15/Mochi-and-Friends-v1.9.15.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.15/Mochi-and-Friends-v1.9.15.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.15/Mochi-and-Friends-v1.9.15.dmg",
+  "notes": "Added full Windows edition with all pets, Thai speech bubbles, and automatic dual-platform updates",
+  "release_notes": "Added full Windows edition with all pets, Thai speech bubbles, and automatic dual-platform updates",
+  "sha256": "26168d871e0091fd0a0c35bd09485b79e140d3052e656fd84536c0c5f6eecac6"
 }
