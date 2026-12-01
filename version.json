@@ -5,8 +5,5 @@
   "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.20/Mochi-and-Friends-v1.9.20.dmg",
   "notes": "Fixed Work mode laptop layering (behind pet) and proportions on macOS and Windows",
   "release_notes": "Fixed Work mode laptop layering (behind pet) and proportions on macOS and Windows",
-  "sha256": "4683585d533575c0513c9746b3257e9711ebadf7f413ad99392eec70f8c2138a",
-  "win_version": "1.9.20",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.20/Mochi-and-Friends-v1.9.20-win-x64.exe",
-  "win_sha256": "ec8eeec2c458edd6c75c7d2cf7ab9d48578b2b98625047a0c4a610d51f0ddd73"
+  "sha256": "4683585d533575c0513c9746b3257e9711ebadf7f413ad99392eec70f8c2138a"
 }
