@@ -5,8 +5,5 @@
   "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.18/Mochi-and-Friends-v1.9.18.dmg",
   "notes": "Updated Mayu animation sprites (240 frames refreshed across baby, adult, and master)",
   "release_notes": "Updated Mayu animation sprites (240 frames refreshed across baby, adult, and master)",
-  "sha256": "6873e8de46aa7970c197c16069c13d40fa55668a9f3d9c233f6a99114fca2516",
-  "win_version": "1.9.18",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.18/Mochi-and-Friends-v1.9.18-win-x64.exe",
-  "win_sha256": "ca79a195cb218216ca603551c3cb1e9f3b1a78e6ab5ff37fac486bb33456db79"
+  "sha256": "6873e8de46aa7970c197c16069c13d40fa55668a9f3d9c233f6a99114fca2516"
 }
