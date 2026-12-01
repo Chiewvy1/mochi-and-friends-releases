@@ -1,9 +1,9 @@
 {
-  "version": "1.9.20",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.20/Mochi-and-Friends-v1.9.20.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.20/Mochi-and-Friends-v1.9.20.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.20/Mochi-and-Friends-v1.9.20.dmg",
-  "notes": "Fixed Work mode laptop layering (behind pet) and proportions on macOS and Windows",
-  "release_notes": "Fixed Work mode laptop layering (behind pet) and proportions on macOS and Windows",
-  "sha256": "4683585d533575c0513c9746b3257e9711ebadf7f413ad99392eec70f8c2138a"
+  "version": "1.9.21",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.21/Mochi-and-Friends-v1.9.21.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.21/Mochi-and-Friends-v1.9.21.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.21/Mochi-and-Friends-v1.9.21.dmg",
+  "notes": "Fixed click-through reliability on macOS and Windows plus Work laptop layering and sizing",
+  "release_notes": "Fixed click-through reliability on macOS and Windows plus Work laptop layering and sizing",
+  "sha256": "aa0714e3f0b50b1cec163c31c90d0e42fec5ce61d78c7bd44dd0a4841b957520"
 }
