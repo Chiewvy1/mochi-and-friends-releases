@@ -1,9 +1,9 @@
 {
-  "version": "1.9.10",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.10/Mochi-and-Friends-v1.9.10.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.10/Mochi-and-Friends-v1.9.10.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.10/Mochi-and-Friends-v1.9.10.dmg",
-  "notes": "All-screen per-monitor overlay panels so pet roaming and floating HUD dragging work seamlessly across every connected display",
-  "release_notes": "All-screen per-monitor overlay panels so pet roaming and floating HUD dragging work seamlessly across every connected display",
+  "version": "1.9.11",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.11/Mochi-and-Friends-v1.9.11.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.11/Mochi-and-Friends-v1.9.11.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.11/Mochi-and-Friends-v1.9.11.dmg",
+  "notes": "Added new free pet: The President (ท่านประธาน) with 272 high-res frames and 50 Thai personality dialogue lines",
+  "release_notes": "Added new free pet: The President (ท่านประธาน) with 272 high-res frames and 50 Thai personality dialogue lines",
   "sha256": "420e62cdb1938a3555d2e220169efc3ee93ffefeaea8e72fec811eb6b1a5964b"
 }
