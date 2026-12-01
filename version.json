@@ -6,7 +6,7 @@
   "notes": "Windows v1.9.16: Full game engine (Hunger/Energy/Happy/Bond, XP/Levels, Evolution, save.json), macOS-style dark glass HUD, right-click menu, crisp pixel art & smart speech bubbles",
   "release_notes": "Windows v1.9.16: Full game engine (Hunger/Energy/Happy/Bond, XP/Levels, Evolution, save.json), macOS-style dark glass HUD, right-click menu, crisp pixel art & smart speech bubbles",
   "sha256": "cb858cc5fdac477b8b28a7b9470c76f5624bc4f13d69016918632096146118f7",
-  "win_version": "1.9.15",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.15/Mochi-and-Friends-v1.9.15-win-x64.exe",
-  "win_sha256": "a3cfe7204b21aef65613273d42afeeba5d82b19e356ec3023d10bb1f1ea8907d"
+  "win_version": "1.9.16",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.16/Mochi-and-Friends-v1.9.16-win-x64.exe",
+  "win_sha256": "9d71670a2d4328925bf51302b6558a51d9948a0bf0a50ff6e8cff6c98558fe51"
 }
