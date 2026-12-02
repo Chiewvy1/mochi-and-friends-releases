@@ -5,8 +5,5 @@
   "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.28/Mochi-and-Friends-v1.9.28.dmg",
   "notes": "Updated Biscuit animation assets (272 refined frames)",
   "release_notes": "Updated Biscuit animation assets (272 refined frames)",
-  "sha256": "45622fd52a9c08aeacc3243b9e474aa2a85d956e84ed35661a217def4f1896e7",
-  "win_version": "1.9.28",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.28/Mochi-and-Friends-v1.9.28-win-x64.exe",
-  "win_sha256": "d499cd98b882203f5bbf802a2bb6fcbbc78021eb17774b4f96df38f64a96e134"
+  "sha256": "45622fd52a9c08aeacc3243b9e474aa2a85d956e84ed35661a217def4f1896e7"
 }
