@@ -1,9 +1,9 @@
 {
-  "version": "1.9.29",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.29/Mochi-and-Friends-v1.9.29.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.29/Mochi-and-Friends-v1.9.29.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.29/Mochi-and-Friends-v1.9.29.dmg",
-  "notes": "Fixed Hamtaro Jostar flickering/avatar collision with The President",
-  "release_notes": "Fixed Hamtaro Jostar flickering/avatar collision with The President",
-  "sha256": "6cfd4b054de50980ed892c722496f1e6257fbea05219e2e5e91258c75f0e51b9"
+  "version": "1.9.30",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.30/Mochi-and-Friends-v1.9.30.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.30/Mochi-and-Friends-v1.9.30.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.30/Mochi-and-Friends-v1.9.30.dmg",
+  "notes": "Added Pets button after Clean and 1-by-1 pet carousel with locked evolution silhouettes",
+  "release_notes": "Added Pets button after Clean and 1-by-1 pet carousel with locked evolution silhouettes",
+  "sha256": "1ed1c0302a88e71b99a0071129b7b546a76e60e8ea819d3db6a9c824b26f0634"
 }
