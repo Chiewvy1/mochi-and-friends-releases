@@ -1,9 +1,9 @@
 {
-  "version": "1.9.27",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.27/Mochi-and-Friends-v1.9.27.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.27/Mochi-and-Friends-v1.9.27.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.27/Mochi-and-Friends-v1.9.27.dmg",
-  "notes": "Fixed floating dock disappearing on mismatched dual-monitor macOS setups",
-  "release_notes": "Fixed floating dock disappearing on mismatched dual-monitor macOS setups",
-  "sha256": "cb0fd2d23e9e5640d061b1fff26b8d4f2aa01c20aa0c5b7d78fe85ef9ecf4075"
+  "version": "1.9.28",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.28/Mochi-and-Friends-v1.9.28.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.28/Mochi-and-Friends-v1.9.28.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.28/Mochi-and-Friends-v1.9.28.dmg",
+  "notes": "Updated Biscuit animation assets (272 refined frames)",
+  "release_notes": "Updated Biscuit animation assets (272 refined frames)",
+  "sha256": "45622fd52a9c08aeacc3243b9e474aa2a85d956e84ed35661a217def4f1896e7"
 }
