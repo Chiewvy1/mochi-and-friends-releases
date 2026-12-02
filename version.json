@@ -5,5 +5,8 @@
   "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.32/Mochi-and-Friends-v1.9.32.dmg",
   "notes": "Hygiene, bath, brush, hair dryer, cat grass, sickness and revive",
   "release_notes": "Hygiene, bath, brush, hair dryer, cat grass, sickness and revive",
-  "sha256": "faed6c9196f61353c1ef3e202a67e66581ace5dbb9a765007742813fd374fdd5"
+  "sha256": "faed6c9196f61353c1ef3e202a67e66581ace5dbb9a765007742813fd374fdd5",
+  "win_version": "1.9.32",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.32/Mochi-and-Friends-v1.9.32-win-x64.exe",
+  "win_sha256": "59bcd8a258fc6d158ade884baa355c12f6e2d68ac6043d1011e29ecf23bbb94c"
 }
