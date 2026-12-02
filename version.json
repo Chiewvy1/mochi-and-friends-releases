@@ -5,8 +5,5 @@
   "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.25/Mochi-and-Friends-v1.9.25.dmg",
   "notes": "Compact macOS menu bar icon so it never hides behind the MacBook notch",
   "release_notes": "Compact macOS menu bar icon so it never hides behind the MacBook notch",
-  "sha256": "3b05c70efdda992a715bb70c948afb6bbc3c1c3741c0bdebdd9d8604583b3929",
-  "win_version": "1.9.25",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.25/Mochi-and-Friends-v1.9.25-win-x64.exe",
-  "win_sha256": "43cda2454de3cc7e0b4d1b23d32eae646c08a22ded2f970066b36ddd13267ad2"
+  "sha256": "3b05c70efdda992a715bb70c948afb6bbc3c1c3741c0bdebdd9d8604583b3929"
 }
