@@ -5,8 +5,5 @@
   "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.21/Mochi-and-Friends-v1.9.21.dmg",
   "notes": "Fixed click-through reliability on macOS and Windows plus Work laptop layering and sizing",
   "release_notes": "Fixed click-through reliability on macOS and Windows plus Work laptop layering and sizing",
-  "sha256": "aa0714e3f0b50b1cec163c31c90d0e42fec5ce61d78c7bd44dd0a4841b957520",
-  "win_version": "1.9.22",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.22/Mochi-and-Friends-v1.9.22-win-x64.exe",
-  "win_sha256": "07d4e63acceaa3ddd10e90b88d1cc5fd24291f5229a07fa6ac8cf86746f21e59"
+  "sha256": "aa0714e3f0b50b1cec163c31c90d0e42fec5ce61d78c7bd44dd0a4841b957520"
 }
