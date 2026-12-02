@@ -5,5 +5,8 @@
   "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.30/Mochi-and-Friends-v1.9.30.dmg",
   "notes": "Added Pets button after Clean and 1-by-1 pet carousel with locked evolution silhouettes",
   "release_notes": "Added Pets button after Clean and 1-by-1 pet carousel with locked evolution silhouettes",
-  "sha256": "1ed1c0302a88e71b99a0071129b7b546a76e60e8ea819d3db6a9c824b26f0634"
+  "sha256": "1ed1c0302a88e71b99a0071129b7b546a76e60e8ea819d3db6a9c824b26f0634",
+  "win_version": "1.9.30",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.30/Mochi-and-Friends-v1.9.30-win-x64.exe",
+  "win_sha256": "bd8161d05cdd8fa7391b4a979229e2a8a53c5611b4c19aacda7f38db09157e13"
 }
