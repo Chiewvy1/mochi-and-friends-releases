@@ -1,9 +1,9 @@
 {
-  "version": "1.9.25",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.25/Mochi-and-Friends-v1.9.25.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.25/Mochi-and-Friends-v1.9.25.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.25/Mochi-and-Friends-v1.9.25.dmg",
-  "notes": "Compact macOS menu bar icon so it never hides behind the MacBook notch",
-  "release_notes": "Compact macOS menu bar icon so it never hides behind the MacBook notch",
-  "sha256": "3b05c70efdda992a715bb70c948afb6bbc3c1c3741c0bdebdd9d8604583b3929"
+  "version": "1.9.26",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.26/Mochi-and-Friends-v1.9.26.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.26/Mochi-and-Friends-v1.9.26.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.26/Mochi-and-Friends-v1.9.26.dmg",
+  "notes": "Added new pet: Hamtaro Jostar (แฮมทาโร่ โจสตาร์) with 34 animations and 50 Thai dialogue lines",
+  "release_notes": "Added new pet: Hamtaro Jostar (แฮมทาโร่ โจสตาร์) with 34 animations and 50 Thai dialogue lines",
+  "sha256": "a8a4da6e71451982cc8b8a182b4cc5ee0643e3e809d2cf0881c90f17f748c123"
 }
