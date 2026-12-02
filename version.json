@@ -5,8 +5,5 @@
   "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.31/Mochi-and-Friends-v1.9.31.dmg",
   "notes": "Enlarged Switch Pet spotlight with live idle animation and top-middle name",
   "release_notes": "Enlarged Switch Pet spotlight with live idle animation and top-middle name",
-  "sha256": "a9c6c1f4a74e1704c2e6cfa3ea1c3aea31d2420d29400c2524a08b8cb94a986c",
-  "win_version": "1.9.31",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.31/Mochi-and-Friends-v1.9.31-win-x64.exe",
-  "win_sha256": "d5ee0d867453c4e16e61592152400b5485f12527d0dcb6f8f959c7cdd50f528d"
+  "sha256": "a9c6c1f4a74e1704c2e6cfa3ea1c3aea31d2420d29400c2524a08b8cb94a986c"
 }
