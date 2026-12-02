@@ -5,8 +5,5 @@
   "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.26/Mochi-and-Friends-v1.9.26.dmg",
   "notes": "Added new pet: Hamtaro Jostar (แฮมทาโร่ โจสตาร์) with 34 animations and 50 Thai dialogue lines",
   "release_notes": "Added new pet: Hamtaro Jostar (แฮมทาโร่ โจสตาร์) with 34 animations and 50 Thai dialogue lines",
-  "sha256": "a8a4da6e71451982cc8b8a182b4cc5ee0643e3e809d2cf0881c90f17f748c123",
-  "win_version": "1.9.26",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.26/Mochi-and-Friends-v1.9.26-win-x64.exe",
-  "win_sha256": "545bc74e62661120935942e3a627ae6921fc096bc0d77797f90f097a8da89625"
+  "sha256": "a8a4da6e71451982cc8b8a182b4cc5ee0643e3e809d2cf0881c90f17f748c123"
 }
