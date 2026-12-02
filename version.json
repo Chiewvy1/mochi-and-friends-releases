@@ -5,5 +5,8 @@
   "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.24/Mochi-and-Friends-v1.9.24.dmg",
   "notes": "Refreshed The President animation assets (272 frames) on macOS and Windows",
   "release_notes": "Refreshed The President animation assets (272 frames) on macOS and Windows",
-  "sha256": "a29bb1884441ebd42463ae826c56743d10b9d63e4bf4c70a88c3c0134e6a31d8"
+  "sha256": "a29bb1884441ebd42463ae826c56743d10b9d63e4bf4c70a88c3c0134e6a31d8",
+  "win_version": "1.9.24",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.24/Mochi-and-Friends-v1.9.24-win-x64.exe",
+  "win_sha256": "df309e00f3ec94905d5a1a9364f22991c24e257f68ef456b139789d5a87710ae"
 }
