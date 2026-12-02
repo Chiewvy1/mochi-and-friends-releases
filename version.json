@@ -5,8 +5,5 @@
   "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.29/Mochi-and-Friends-v1.9.29.dmg",
   "notes": "Fixed Hamtaro Jostar flickering/avatar collision with The President",
   "release_notes": "Fixed Hamtaro Jostar flickering/avatar collision with The President",
-  "sha256": "6cfd4b054de50980ed892c722496f1e6257fbea05219e2e5e91258c75f0e51b9",
-  "win_version": "1.9.29",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.29/Mochi-and-Friends-v1.9.29-win-x64.exe",
-  "win_sha256": "18308495b38fcef7f3afa35df0859988cd7b3a18a684dccd4cf5451f59fe014d"
+  "sha256": "6cfd4b054de50980ed892c722496f1e6257fbea05219e2e5e91258c75f0e51b9"
 }
