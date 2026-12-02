@@ -5,8 +5,5 @@
   "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.27/Mochi-and-Friends-v1.9.27.dmg",
   "notes": "Fixed floating dock disappearing on mismatched dual-monitor macOS setups",
   "release_notes": "Fixed floating dock disappearing on mismatched dual-monitor macOS setups",
-  "sha256": "cb0fd2d23e9e5640d061b1fff26b8d4f2aa01c20aa0c5b7d78fe85ef9ecf4075",
-  "win_version": "1.9.27",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.27/Mochi-and-Friends-v1.9.27-win-x64.exe",
-  "win_sha256": "88056210a83807650d85830f02f28398f10f45920b49834e7dba6a234a536c51"
+  "sha256": "cb0fd2d23e9e5640d061b1fff26b8d4f2aa01c20aa0c5b7d78fe85ef9ecf4075"
 }
