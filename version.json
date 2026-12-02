@@ -1,11 +1,11 @@
 {
-  "version": "1.9.35",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.35/Mochi-and-Friends-v1.9.35.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.35/Mochi-and-Friends-v1.9.35.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.35/Mochi-and-Friends-v1.9.35.dmg",
-  "notes": "Health system, medicine, 10-level bond, energy and sleep rules, calmer movement, update progress",
-  "release_notes": "Health system, medicine, 10-level bond, energy and sleep rules, calmer movement, update progress",
-  "sha256": "68726dd52f74e9120b2b979e923859fc0be4926cd4bd874af1ade02c2c7ac251",
+  "version": "1.9.36",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.36/Mochi-and-Friends-v1.9.36.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.36/Mochi-and-Friends-v1.9.36.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.36/Mochi-and-Friends-v1.9.36.dmg",
+  "notes": "Windows: care props now show, Pets carousel like Mac",
+  "release_notes": "Windows: care props now show, Pets carousel like Mac",
+  "sha256": "c8a2328bd8e0dc52d4733cd7f4ece57b422485dbeb6466579de1e59bf566fc0b",
   "win_version": "1.9.35",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.35/Mochi-and-Friends-v1.9.35-win-x64.exe",
   "win_sha256": "eddeb4487c94830481952d8fd8521fa497d3be8d02b356c50ed95325dc219cf5"
