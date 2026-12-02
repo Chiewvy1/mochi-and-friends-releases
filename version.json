@@ -1,9 +1,9 @@
 {
-  "version": "1.9.24",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.24/Mochi-and-Friends-v1.9.24.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.24/Mochi-and-Friends-v1.9.24.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.24/Mochi-and-Friends-v1.9.24.dmg",
-  "notes": "Refreshed The President animation assets (272 frames) on macOS and Windows",
-  "release_notes": "Refreshed The President animation assets (272 frames) on macOS and Windows",
-  "sha256": "a29bb1884441ebd42463ae826c56743d10b9d63e4bf4c70a88c3c0134e6a31d8"
+  "version": "1.9.25",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.25/Mochi-and-Friends-v1.9.25.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.25/Mochi-and-Friends-v1.9.25.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.25/Mochi-and-Friends-v1.9.25.dmg",
+  "notes": "Compact macOS menu bar icon so it never hides behind the MacBook notch",
+  "release_notes": "Compact macOS menu bar icon so it never hides behind the MacBook notch",
+  "sha256": "3b05c70efdda992a715bb70c948afb6bbc3c1c3741c0bdebdd9d8604583b3929"
 }
