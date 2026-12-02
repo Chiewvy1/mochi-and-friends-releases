@@ -1,9 +1,9 @@
 {
-  "version": "1.9.30",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.30/Mochi-and-Friends-v1.9.30.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.30/Mochi-and-Friends-v1.9.30.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.30/Mochi-and-Friends-v1.9.30.dmg",
-  "notes": "Added Pets button after Clean and 1-by-1 pet carousel with locked evolution silhouettes",
-  "release_notes": "Added Pets button after Clean and 1-by-1 pet carousel with locked evolution silhouettes",
-  "sha256": "1ed1c0302a88e71b99a0071129b7b546a76e60e8ea819d3db6a9c824b26f0634"
+  "version": "1.9.31",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.31/Mochi-and-Friends-v1.9.31.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.31/Mochi-and-Friends-v1.9.31.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.31/Mochi-and-Friends-v1.9.31.dmg",
+  "notes": "Enlarged Switch Pet spotlight with live idle animation and top-middle name",
+  "release_notes": "Enlarged Switch Pet spotlight with live idle animation and top-middle name",
+  "sha256": "a9c6c1f4a74e1704c2e6cfa3ea1c3aea31d2420d29400c2524a08b8cb94a986c"
 }
