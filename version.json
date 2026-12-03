@@ -1,11 +1,11 @@
 {
-  "version": "1.9.46",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.46/Mochi-and-Friends-v1.9.46.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.46/Mochi-and-Friends-v1.9.46.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.46/Mochi-and-Friends-v1.9.46.dmg",
-  "notes": "Shop | Inventory tabs",
-  "release_notes": "Shop | Inventory tabs",
-  "sha256": "c22bc749cd7f8a7abae17c25af3fc02c903f01a0c3779443d111a89c1811e6bf",
+  "version": "1.9.47",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.47/Mochi-and-Friends-v1.9.47.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.47/Mochi-and-Friends-v1.9.47.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.47/Mochi-and-Friends-v1.9.47.dmg",
+  "notes": "New pet Loona, Master form choice, Inventory in More, smarter mouse and fish",
+  "release_notes": "New pet Loona, Master form choice, Inventory in More, smarter mouse and fish",
+  "sha256": "beb865316c04570d6743b75f951e485075dbfcae42435c4effb2fe8770a3a52b",
   "win_version": "1.9.46",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.46/Mochi-and-Friends-v1.9.46-win-x64.exe",
   "win_sha256": "febe4ac5d4a4c315abb8c2d817d4b9d9a165013c4149540aa7b0d83d2bfaa43c"
