@@ -6,7 +6,7 @@
   "notes": "Faster, safer release process (smaller download)",
   "release_notes": "Faster, safer release process (smaller download)",
   "sha256": "5a772ae9648369b4e0b64e16eccbd4a5f2989af6624c31d5788f9d57e3ccf106",
-  "win_version": "1.9.44",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.44/Mochi-and-Friends-v1.9.44-win-x64.exe",
-  "win_sha256": "140def1ee70e9eb870e1032ade4b9a84482eeabca0bc0fbf837c56a648f24639"
+  "win_version": "1.9.45",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.45/Mochi-and-Friends-v1.9.45-win-x64.exe",
+  "win_sha256": "9b51b35e7d75cf4fd96fd3798de679f9a1ffd632c1551c21a9c69e5f24e942d2"
 }
