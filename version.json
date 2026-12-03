@@ -3,9 +3,9 @@
   "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.40/Mochi-and-Friends-v1.9.40.dmg",
   "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.40/Mochi-and-Friends-v1.9.40.dmg",
   "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.40/Mochi-and-Friends-v1.9.40.dmg",
-  "notes": "Shop with coins, treats, hats and beds",
-  "release_notes": "Shop with coins, treats, hats and beds",
-  "sha256": "2371670e0eac4dafd535d7c0567e3736957fa384dff0d38145d57e237dd142fb",
+  "notes": "Shop with beds, coins",
+  "release_notes": "Shop with beds, coins",
+  "sha256": "c190a3f02a471ebb0d80cc5d61c34dfb46e75ed04acfe5922ad02c70cd5cc5f0",
   "win_version": "1.9.40",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.40/Mochi-and-Friends-v1.9.40-win-x64.exe",
   "win_sha256": "c51620becc549f62f6773753f07a8ba1595594246b5f1043c673b5b0b703273e"
