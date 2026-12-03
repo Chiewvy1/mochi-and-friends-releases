@@ -1,11 +1,11 @@
 {
-  "version": "1.9.41",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.41/Mochi-and-Friends-v1.9.41.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.41/Mochi-and-Friends-v1.9.41.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.41/Mochi-and-Friends-v1.9.41.dmg",
-  "notes": "Exhausted wake fix, faster sleep recovery, Shop text button",
-  "release_notes": "Exhausted wake fix, faster sleep recovery, Shop text button",
-  "sha256": "01fc03dcbefa272f0acd0717424fb1b00d0b99fffc0dca59f1df1c21b65775fd",
+  "version": "1.9.42",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.42/Mochi-and-Friends-v1.9.42.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.42/Mochi-and-Friends-v1.9.42.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.42/Mochi-and-Friends-v1.9.42.dmg",
+  "notes": "Potions, Inventory, item preview, new coin rules, bond bonus up to x5",
+  "release_notes": "Potions, Inventory, item preview, new coin rules, bond bonus up to x5",
+  "sha256": "1359ec2e26d31aa98b60cdc43239f115dff57a2cf9b48c400a3636f693f1a4b7",
   "win_version": "1.9.41",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.41/Mochi-and-Friends-v1.9.41-win-x64.exe",
   "win_sha256": "0c255144defdba27a221bd0381e2fff1bfecba1c3f2a1f2afcd6665b15ff4e9e"
