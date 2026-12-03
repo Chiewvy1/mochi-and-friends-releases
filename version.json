@@ -6,7 +6,7 @@
   "notes": "Exhausted wake fix, faster sleep recovery, Shop text button",
   "release_notes": "Exhausted wake fix, faster sleep recovery, Shop text button",
   "sha256": "01fc03dcbefa272f0acd0717424fb1b00d0b99fffc0dca59f1df1c21b65775fd",
-  "win_version": "1.9.40",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.40/Mochi-and-Friends-v1.9.40-win-x64.exe",
-  "win_sha256": "a4660f459819099e78755b11777efaa70a3c0fbf5772f59d7ca155d8cb41b5b0"
+  "win_version": "1.9.41",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.41/Mochi-and-Friends-v1.9.41-win-x64.exe",
+  "win_sha256": "0c255144defdba27a221bd0381e2fff1bfecba1c3f2a1f2afcd6665b15ff4e9e"
 }
