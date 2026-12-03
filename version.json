@@ -1,11 +1,11 @@
 {
-  "version": "1.9.44",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.44/Mochi-and-Friends-v1.9.44.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.44/Mochi-and-Friends-v1.9.44.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.44/Mochi-and-Friends-v1.9.44.dmg",
-  "notes": "Toys shop (runaway mouse, bone, yarn, jingle ball, fish), refined Biscuit, lying sleep pose on beds",
-  "release_notes": "Toys shop (runaway mouse, bone, yarn, jingle ball, fish), refined Biscuit, lying sleep pose on beds",
-  "sha256": "043218096d440c9845d2ea099f7d5f39c7ff775d05b2fe39ae73e1e6bef25356",
+  "version": "1.9.45",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.45/Mochi-and-Friends-v1.9.45.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.45/Mochi-and-Friends-v1.9.45.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.45/Mochi-and-Friends-v1.9.45.dmg",
+  "notes": "Faster, safer release process (smaller download)",
+  "release_notes": "Faster, safer release process (smaller download)",
+  "sha256": "5a772ae9648369b4e0b64e16eccbd4a5f2989af6624c31d5788f9d57e3ccf106",
   "win_version": "1.9.44",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.44/Mochi-and-Friends-v1.9.44-win-x64.exe",
   "win_sha256": "140def1ee70e9eb870e1032ade4b9a84482eeabca0bc0fbf837c56a648f24639"
