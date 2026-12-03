@@ -1,11 +1,11 @@
 {
-  "version": "1.9.40",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.40/Mochi-and-Friends-v1.9.40.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.40/Mochi-and-Friends-v1.9.40.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.40/Mochi-and-Friends-v1.9.40.dmg",
-  "notes": "Bed shop button, coins, new work laptop, refined Biscuit, full status on hover",
-  "release_notes": "Bed shop button, coins, new work laptop, refined Biscuit, full status on hover",
-  "sha256": "b54c6401d3379c64d40287213f79e2b46dd034779972bb9ece3e0ab14e462c61",
+  "version": "1.9.41",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.41/Mochi-and-Friends-v1.9.41.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.41/Mochi-and-Friends-v1.9.41.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.41/Mochi-and-Friends-v1.9.41.dmg",
+  "notes": "Exhausted wake fix, faster sleep recovery, Shop text button",
+  "release_notes": "Exhausted wake fix, faster sleep recovery, Shop text button",
+  "sha256": "01fc03dcbefa272f0acd0717424fb1b00d0b99fffc0dca59f1df1c21b65775fd",
   "win_version": "1.9.40",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.40/Mochi-and-Friends-v1.9.40-win-x64.exe",
   "win_sha256": "a4660f459819099e78755b11777efaa70a3c0fbf5772f59d7ca155d8cb41b5b0"
