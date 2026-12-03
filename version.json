@@ -1,11 +1,11 @@
 {
-  "version": "1.9.45",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.45/Mochi-and-Friends-v1.9.45.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.45/Mochi-and-Friends-v1.9.45.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.45/Mochi-and-Friends-v1.9.45.dmg",
-  "notes": "Faster, safer release process (smaller download)",
-  "release_notes": "Faster, safer release process (smaller download)",
-  "sha256": "5a772ae9648369b4e0b64e16eccbd4a5f2989af6624c31d5788f9d57e3ccf106",
+  "version": "1.9.46",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.46/Mochi-and-Friends-v1.9.46.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.46/Mochi-and-Friends-v1.9.46.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.46/Mochi-and-Friends-v1.9.46.dmg",
+  "notes": "Shop | Inventory tabs",
+  "release_notes": "Shop | Inventory tabs",
+  "sha256": "c22bc749cd7f8a7abae17c25af3fc02c903f01a0c3779443d111a89c1811e6bf",
   "win_version": "1.9.45",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.45/Mochi-and-Friends-v1.9.45-win-x64.exe",
   "win_sha256": "9b51b35e7d75cf4fd96fd3798de679f9a1ffd632c1551c21a9c69e5f24e942d2"
