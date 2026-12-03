@@ -3,9 +3,9 @@
   "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.40/Mochi-and-Friends-v1.9.40.dmg",
   "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.40/Mochi-and-Friends-v1.9.40.dmg",
   "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.40/Mochi-and-Friends-v1.9.40.dmg",
-  "notes": "Bed shop, coins, new work laptop and basket icon",
-  "release_notes": "Bed shop, coins, new work laptop and basket icon",
-  "sha256": "fa7ce1b7be936bbb68974eb2e0a5952e9b78693482a0729be7e87b2cd20c9c92",
+  "notes": "Bed shop button, coins, new work laptop, refined Biscuit, full status on hover",
+  "release_notes": "Bed shop button, coins, new work laptop, refined Biscuit, full status on hover",
+  "sha256": "b54c6401d3379c64d40287213f79e2b46dd034779972bb9ece3e0ab14e462c61",
   "win_version": "1.9.40",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.40/Mochi-and-Friends-v1.9.40-win-x64.exe",
   "win_sha256": "e5ea217aaadb89dbba589d9011ba53d0b86724a4d2a788a119d08cd105e1e3bf"
