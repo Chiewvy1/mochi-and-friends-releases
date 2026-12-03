@@ -1,11 +1,11 @@
 {
-  "version": "1.9.39",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.39/Mochi-and-Friends-v1.9.39.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.39/Mochi-and-Friends-v1.9.39.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.39/Mochi-and-Friends-v1.9.39.dmg",
-  "notes": "Enhanced Pakin, animated Christmas bed, carry sleeping pet",
-  "release_notes": "Enhanced Pakin, animated Christmas bed, carry sleeping pet",
-  "sha256": "537ca9ef7f68d4498181d961018b88b4cd2e4086e99884a8b311e35cde82de6c",
+  "version": "1.9.40",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.40/Mochi-and-Friends-v1.9.40.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.40/Mochi-and-Friends-v1.9.40.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.40/Mochi-and-Friends-v1.9.40.dmg",
+  "notes": "Shop with coins, treats, hats and beds",
+  "release_notes": "Shop with coins, treats, hats and beds",
+  "sha256": "2371670e0eac4dafd535d7c0567e3736957fa384dff0d38145d57e237dd142fb",
   "win_version": "1.9.39",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.39/Mochi-and-Friends-v1.9.39-win-x64.exe",
   "win_sha256": "b51367ed75427ab259dd485b8ecf6a45bd9c3436c43a022d7d37544fd6b59804"
