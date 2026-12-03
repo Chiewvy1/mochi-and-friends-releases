@@ -6,7 +6,7 @@
   "notes": "Stats pause while laptop sleeps or app is closed; sleep refills health",
   "release_notes": "Stats pause while laptop sleeps or app is closed; sleep refills health",
   "sha256": "b6afb94f8e0968a4f9db9310872156a7edd26fea37ed43b8fdf78d31b6275cb9",
-  "win_version": "1.9.36",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.36/Mochi-and-Friends-v1.9.36-win-x64.exe",
-  "win_sha256": "335a9adfd6aa09f18f7def316987b9e4964b57c9abeffb28653dce6627ae1ce6"
+  "win_version": "1.9.37",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.37/Mochi-and-Friends-v1.9.37-win-x64.exe",
+  "win_sha256": "11c37a9edb9b011d6062dd7194b6c32f6e9f04a407c6a7fdc8a98fd5e013e9ac"
 }
