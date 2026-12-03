@@ -5,5 +5,8 @@
   "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.39/Mochi-and-Friends-v1.9.39.dmg",
   "notes": "Enhanced Pakin, animated Christmas bed, carry sleeping pet",
   "release_notes": "Enhanced Pakin, animated Christmas bed, carry sleeping pet",
-  "sha256": "537ca9ef7f68d4498181d961018b88b4cd2e4086e99884a8b311e35cde82de6c"
+  "sha256": "537ca9ef7f68d4498181d961018b88b4cd2e4086e99884a8b311e35cde82de6c",
+  "win_version": "1.9.39",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.39/Mochi-and-Friends-v1.9.39-win-x64.exe",
+  "win_sha256": "b51367ed75427ab259dd485b8ecf6a45bd9c3436c43a022d7d37544fd6b59804"
 }
