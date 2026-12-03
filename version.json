@@ -1,11 +1,11 @@
 {
-  "version": "1.9.42",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.42/Mochi-and-Friends-v1.9.42.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.42/Mochi-and-Friends-v1.9.42.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.42/Mochi-and-Friends-v1.9.42.dmg",
-  "notes": "Potions, Inventory, item preview, new coin rules, bond bonus up to x5",
-  "release_notes": "Potions, Inventory, item preview, new coin rules, bond bonus up to x5",
-  "sha256": "1359ec2e26d31aa98b60cdc43239f115dff57a2cf9b48c400a3636f693f1a4b7",
+  "version": "1.9.43",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.43/Mochi-and-Friends-v1.9.43.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.43/Mochi-and-Friends-v1.9.43.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.43/Mochi-and-Friends-v1.9.43.dmg",
+  "notes": "New beds: Parcel Box and Crescent Moon, potion art, refined Biscuit",
+  "release_notes": "New beds: Parcel Box and Crescent Moon, potion art, refined Biscuit",
+  "sha256": "78c6f272d88acfcd38da1088408c1501ff956247d40344d2ea0e81f2755ba408",
   "win_version": "1.9.42",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.42/Mochi-and-Friends-v1.9.42-win-x64.exe",
   "win_sha256": "eb79a6968d27a2132136cb31660aef765873bab89712352f9980ded47e848242"
