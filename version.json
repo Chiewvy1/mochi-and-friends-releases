@@ -1,11 +1,11 @@
 {
-  "version": "1.9.37",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.37/Mochi-and-Friends-v1.9.37.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.37/Mochi-and-Friends-v1.9.37.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.37/Mochi-and-Friends-v1.9.37.dmg",
-  "notes": "Stats pause while laptop sleeps or app is closed; sleep refills health",
-  "release_notes": "Stats pause while laptop sleeps or app is closed; sleep refills health",
-  "sha256": "b6afb94f8e0968a4f9db9310872156a7edd26fea37ed43b8fdf78d31b6275cb9",
+  "version": "1.9.38",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.38/Mochi-and-Friends-v1.9.38.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.38/Mochi-and-Friends-v1.9.38.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.38/Mochi-and-Friends-v1.9.38.dmg",
+  "notes": "Run from cursor (More menu), Christmas sleep bed",
+  "release_notes": "Run from cursor (More menu), Christmas sleep bed",
+  "sha256": "9162962274ff4cf86a2ee74401e0c8442c7841fea83124b1f223c2fef07d9f29",
   "win_version": "1.9.37",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.37/Mochi-and-Friends-v1.9.37-win-x64.exe",
   "win_sha256": "11c37a9edb9b011d6062dd7194b6c32f6e9f04a407c6a7fdc8a98fd5e013e9ac"
