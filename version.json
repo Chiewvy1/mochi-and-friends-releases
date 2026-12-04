@@ -1,11 +1,11 @@
 {
-  "version": "1.9.49",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.49/Mochi-and-Friends-v1.9.49.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.49/Mochi-and-Friends-v1.9.49.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.49/Mochi-and-Friends-v1.9.49.dmg",
-  "notes": "Fix blank popup, Quit button, new Loona dialogue, toy catch coins",
-  "release_notes": "Fix blank popup, Quit button, new Loona dialogue, toy catch coins",
-  "sha256": "2d213c32ed6ca4002e8361e191fa702a3884709d8734411c7709c64cb1a25796",
+  "version": "1.9.50",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.50/Mochi-and-Friends-v1.9.50.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.50/Mochi-and-Friends-v1.9.50.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.50/Mochi-and-Friends-v1.9.50.dmg",
+  "notes": "New pet Doro, Windows pet name fix",
+  "release_notes": "New pet Doro, Windows pet name fix",
+  "sha256": "039a337e278490add249e183005262d6261645cad47f2b50c0f572fa590f1229",
   "win_version": "1.9.49",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.49/Mochi-and-Friends-v1.9.49-win-x64.exe",
   "win_sha256": "72ecb832d856e7ae0081955b8b0cac75a3db98ee19dd663d6679fa35bda082e6"
