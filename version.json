@@ -6,7 +6,7 @@
   "notes": "New pet Doro, Windows pet name fix",
   "release_notes": "New pet Doro, Windows pet name fix",
   "sha256": "039a337e278490add249e183005262d6261645cad47f2b50c0f572fa590f1229",
-  "win_version": "1.9.49",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.49/Mochi-and-Friends-v1.9.49-win-x64.exe",
-  "win_sha256": "72ecb832d856e7ae0081955b8b0cac75a3db98ee19dd663d6679fa35bda082e6"
+  "win_version": "1.9.50",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.50/Mochi-and-Friends-v1.9.50-win-x64.exe",
+  "win_sha256": "89db4c7ef3ce48d37cd65bc28ab924ee0e52325d845a01fa37b01db053e81a78"
 }
