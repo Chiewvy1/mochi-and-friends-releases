@@ -1,11 +1,11 @@
 {
-  "version": "1.9.47",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.47/Mochi-and-Friends-v1.9.47.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.47/Mochi-and-Friends-v1.9.47.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.47/Mochi-and-Friends-v1.9.47.dmg",
-  "notes": "New pet Loona, Master form choice, Inventory in More, smarter mouse and fish",
-  "release_notes": "New pet Loona, Master form choice, Inventory in More, smarter mouse and fish",
-  "sha256": "beb865316c04570d6743b75f951e485075dbfcae42435c4effb2fe8770a3a52b",
+  "version": "1.9.48",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.48/Mochi-and-Friends-v1.9.48.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.48/Mochi-and-Friends-v1.9.48.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.48/Mochi-and-Friends-v1.9.48.dmg",
+  "notes": "Minimised menu snaps to the nearest screen corner",
+  "release_notes": "Minimised menu snaps to the nearest screen corner",
+  "sha256": "e42f16231e4ff9e127d986b01f13b2117ab95e6e48d8e2081cc5b8a671fbec95",
   "win_version": "1.9.47",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.47/Mochi-and-Friends-v1.9.47-win-x64.exe",
   "win_sha256": "34ab3e5fa35a32e4062e35073b36d5ab9582db51192147c94adb737eb77fd822"
