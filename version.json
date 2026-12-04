@@ -6,7 +6,7 @@
   "notes": "Fix blank popup, Quit button, new Loona dialogue, toy catch coins",
   "release_notes": "Fix blank popup, Quit button, new Loona dialogue, toy catch coins",
   "sha256": "2d213c32ed6ca4002e8361e191fa702a3884709d8734411c7709c64cb1a25796",
-  "win_version": "1.9.48",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.48/Mochi-and-Friends-v1.9.48-win-x64.exe",
-  "win_sha256": "9165e2d168fafe8b943f8510974c44b73588d65883883fa833b4dd7b366a3868"
+  "win_version": "1.9.49",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.49/Mochi-and-Friends-v1.9.49-win-x64.exe",
+  "win_sha256": "72ecb832d856e7ae0081955b8b0cac75a3db98ee19dd663d6679fa35bda082e6"
 }
