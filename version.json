@@ -6,7 +6,7 @@
   "notes": "Minimised menu snaps to the nearest screen corner",
   "release_notes": "Minimised menu snaps to the nearest screen corner",
   "sha256": "e42f16231e4ff9e127d986b01f13b2117ab95e6e48d8e2081cc5b8a671fbec95",
-  "win_version": "1.9.47",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.47/Mochi-and-Friends-v1.9.47-win-x64.exe",
-  "win_sha256": "34ab3e5fa35a32e4062e35073b36d5ab9582db51192147c94adb737eb77fd822"
+  "win_version": "1.9.48",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.48/Mochi-and-Friends-v1.9.48-win-x64.exe",
+  "win_sha256": "9165e2d168fafe8b943f8510974c44b73588d65883883fa833b4dd7b366a3868"
 }
