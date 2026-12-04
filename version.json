@@ -1,11 +1,11 @@
 {
-  "version": "1.9.50",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.50/Mochi-and-Friends-v1.9.50.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.50/Mochi-and-Friends-v1.9.50.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.50/Mochi-and-Friends-v1.9.50.dmg",
-  "notes": "New pet Doro, Windows pet name fix",
-  "release_notes": "New pet Doro, Windows pet name fix",
-  "sha256": "039a337e278490add249e183005262d6261645cad47f2b50c0f572fa590f1229",
+  "version": "1.9.51",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.51/Mochi-and-Friends-v1.9.51.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.51/Mochi-and-Friends-v1.9.51.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.51/Mochi-and-Friends-v1.9.51.dmg",
+  "notes": "Scroll fix for Pets and Shop on multiple screens, easier test builds",
+  "release_notes": "Scroll fix for Pets and Shop on multiple screens, easier test builds",
+  "sha256": "d4ba09adf8701a92bcf27cf1d541c20c726d168593f46255d2b41752437a8ef7",
   "win_version": "1.9.50",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.50/Mochi-and-Friends-v1.9.50-win-x64.exe",
   "win_sha256": "89db4c7ef3ce48d37cd65bc28ab924ee0e52325d845a01fa37b01db053e81a78"
