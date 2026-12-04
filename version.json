@@ -1,11 +1,11 @@
 {
-  "version": "1.9.51",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.51/Mochi-and-Friends-v1.9.51.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.51/Mochi-and-Friends-v1.9.51.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.51/Mochi-and-Friends-v1.9.51.dmg",
-  "notes": "Scroll fix for Pets and Shop on multiple screens, easier test builds",
-  "release_notes": "Scroll fix for Pets and Shop on multiple screens, easier test builds",
-  "sha256": "d4ba09adf8701a92bcf27cf1d541c20c726d168593f46255d2b41752437a8ef7",
+  "version": "1.9.52",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.52/Mochi-and-Friends-v1.9.52.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.52/Mochi-and-Friends-v1.9.52.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.52/Mochi-and-Friends-v1.9.52.dmg",
+  "notes": "New pet Aurelia; 4x art for Loona, Aurelia, Tung Chae and The President; Crisp pixels with exact sizes and fine − / + steps; lighter on CPU; stats pause while you're away; Phoenix Feather revive potion",
+  "release_notes": "New pet Aurelia; 4x art for Loona, Aurelia, Tung Chae and The President; Crisp pixels with exact sizes and fine − / + steps; lighter on CPU; stats pause while you're away; Phoenix Feather revive potion",
+  "sha256": "9fcf85b9d6871591d12a5dc07758d4919755bfffd019e671e6920fddf6933878",
   "win_version": "1.9.51",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.51/Mochi-and-Friends-v1.9.51-win-x64.exe",
   "win_sha256": "aa2c79fb6bfb525ffa3c724643fba55949bb171fb5431b89287998d6cdbdbbe2"
