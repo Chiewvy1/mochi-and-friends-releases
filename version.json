@@ -1,11 +1,11 @@
 {
-  "version": "1.9.48",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.48/Mochi-and-Friends-v1.9.48.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.48/Mochi-and-Friends-v1.9.48.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.48/Mochi-and-Friends-v1.9.48.dmg",
-  "notes": "Minimised menu snaps to the nearest screen corner",
-  "release_notes": "Minimised menu snaps to the nearest screen corner",
-  "sha256": "e42f16231e4ff9e127d986b01f13b2117ab95e6e48d8e2081cc5b8a671fbec95",
+  "version": "1.9.49",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.49/Mochi-and-Friends-v1.9.49.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.49/Mochi-and-Friends-v1.9.49.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.49/Mochi-and-Friends-v1.9.49.dmg",
+  "notes": "Fix blank popup, Quit button, new Loona dialogue, toy catch coins",
+  "release_notes": "Fix blank popup, Quit button, new Loona dialogue, toy catch coins",
+  "sha256": "2d213c32ed6ca4002e8361e191fa702a3884709d8734411c7709c64cb1a25796",
   "win_version": "1.9.48",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.48/Mochi-and-Friends-v1.9.48-win-x64.exe",
   "win_sha256": "9165e2d168fafe8b943f8510974c44b73588d65883883fa833b4dd7b366a3868"
