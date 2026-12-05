@@ -1,11 +1,11 @@
 {
-  "version": "1.9.54",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.54/Mochi-and-Friends-v1.9.54.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.54/Mochi-and-Friends-v1.9.54.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.54/Mochi-and-Friends-v1.9.54.dmg",
-  "notes": "The President v5B art; 16-frame walk for Pakin, The President and Tung Chae; pet size slider; inventory bag with tabs; hover tips; rainbow Nightmare poops; Nightmare confirm; red Quit; master forms in Pets",
-  "release_notes": "The President v5B art; 16-frame walk for Pakin, The President and Tung Chae; pet size slider; inventory bag with tabs; hover tips; rainbow Nightmare poops; Nightmare confirm; red Quit; master forms in Pets",
-  "sha256": "619677e02e3fce1247fdf31208f2896ac8a82a32b42dc5860d11e2fdb866a77e",
+  "version": "1.9.55",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.55/Mochi-and-Friends-v1.9.55.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.55/Mochi-and-Friends-v1.9.55.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.55/Mochi-and-Friends-v1.9.55.dmg",
+  "notes": "Aurelia v5B art; Biscuit redraw; Phoenix Feather art (100 coins); backpack bag icon moved up; fix 16-frame walks on Mac",
+  "release_notes": "Aurelia v5B art; Biscuit redraw; Phoenix Feather art (100 coins); backpack bag icon moved up; fix 16-frame walks on Mac",
+  "sha256": "e93b7772836d3d6b03e78e9f7b286c62a2140ac004681ed18167604b7ce8684a",
   "win_version": "1.9.51",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.51/Mochi-and-Friends-v1.9.51-win-x64.exe",
   "win_sha256": "aa2c79fb6bfb525ffa3c724643fba55949bb171fb5431b89287998d6cdbdbbe2"
