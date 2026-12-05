@@ -3,9 +3,9 @@
   "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.54/Mochi-and-Friends-v1.9.54.dmg",
   "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.54/Mochi-and-Friends-v1.9.54.dmg",
   "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.54/Mochi-and-Friends-v1.9.54.dmg",
-  "notes": "The President v5B art; pet size slider; inventory bag with tabs; hover tips for stats, symptoms and coins; rainbow Nightmare poops; Nightmare confirm; red Quit; master forms in Pets",
-  "release_notes": "The President v5B art; pet size slider; inventory bag with tabs; hover tips for stats, symptoms and coins; rainbow Nightmare poops; Nightmare confirm; red Quit; master forms in Pets",
-  "sha256": "ef8c051f676d28a9438a6bd44c7457817a87a7095a346f0466ea73dba232c091",
+  "notes": "The President v5B art; 16-frame walk for Pakin, The President and Tung Chae; pet size slider; inventory bag with tabs; hover tips; rainbow Nightmare poops; Nightmare confirm; red Quit; master forms in Pets",
+  "release_notes": "The President v5B art; 16-frame walk for Pakin, The President and Tung Chae; pet size slider; inventory bag with tabs; hover tips; rainbow Nightmare poops; Nightmare confirm; red Quit; master forms in Pets",
+  "sha256": "619677e02e3fce1247fdf31208f2896ac8a82a32b42dc5860d11e2fdb866a77e",
   "win_version": "1.9.51",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.51/Mochi-and-Friends-v1.9.51-win-x64.exe",
   "win_sha256": "aa2c79fb6bfb525ffa3c724643fba55949bb171fb5431b89287998d6cdbdbbe2"
