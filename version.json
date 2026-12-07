@@ -1,11 +1,11 @@
 {
-  "version": "1.9.58",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.58/Mochi-and-Friends-v1.9.58.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.58/Mochi-and-Friends-v1.9.58.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.58/Mochi-and-Friends-v1.9.58.dmg",
-  "notes": "New Crescent Moon and Christmas beds, sized to each pet",
-  "release_notes": "New Crescent Moon and Christmas beds, sized to each pet",
-  "sha256": "5165953d1dde121d232eb8e645e101f234567a93d00171a61404e4e97320d4f5",
+  "version": "1.9.59",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.59/Mochi-and-Friends-v1.9.59.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.59/Mochi-and-Friends-v1.9.59.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.59/Mochi-and-Friends-v1.9.59.dmg",
+  "notes": "New Parcel Box, Floral Lavender and Midnight Mist beds",
+  "release_notes": "New Parcel Box, Floral Lavender and Midnight Mist beds",
+  "sha256": "a1aed3f43439f571b581444a370db53a478da1feb87c74706cee8bc561be5638",
   "win_version": "1.9.51",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.51/Mochi-and-Friends-v1.9.51-win-x64.exe",
   "win_sha256": "aa2c79fb6bfb525ffa3c724643fba55949bb171fb5431b89287998d6cdbdbbe2"
