@@ -1,11 +1,11 @@
 {
-  "version": "1.9.63",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.63/Mochi-and-Friends-v1.9.63.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.63/Mochi-and-Friends-v1.9.63.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.63/Mochi-and-Friends-v1.9.63.dmg",
-  "notes": "Forest bed fix; new President master walk; no extra laptop for pets with their own work prop",
-  "release_notes": "Forest bed fix; new President master walk; no extra laptop for pets with their own work prop",
-  "sha256": "ffc03b0f686796f0f8bfd89db48b3d5ec6d3dec735be4d6c0858c621e453fe8b",
+  "version": "1.9.64",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.64/Mochi-and-Friends-v1.9.64.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.64/Mochi-and-Friends-v1.9.64.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.64/Mochi-and-Friends-v1.9.64.dmg",
+  "notes": "Melline new art; companions (up to 3) and random visitors",
+  "release_notes": "Melline new art; companions (up to 3) and random visitors",
+  "sha256": "9287e9702516ddcaa20a96e63fa452651dbfd019f9eeca9240779a011f9079d7",
   "win_version": "1.9.51",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.51/Mochi-and-Friends-v1.9.51-win-x64.exe",
   "win_sha256": "aa2c79fb6bfb525ffa3c724643fba55949bb171fb5431b89287998d6cdbdbbe2"
