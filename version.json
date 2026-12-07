@@ -3,9 +3,9 @@
   "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.63/Mochi-and-Friends-v1.9.63.dmg",
   "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.63/Mochi-and-Friends-v1.9.63.dmg",
   "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.63/Mochi-and-Friends-v1.9.63.dmg",
-  "notes": "Fix Forest bed background",
-  "release_notes": "Fix Forest bed background",
-  "sha256": "c744576d6e59df107789bc26f25118e48a226ce5ba339bf8a63070311138544a",
+  "notes": "Fix Forest bed background; no extra laptop for pets with their own work prop",
+  "release_notes": "Fix Forest bed background; no extra laptop for pets with their own work prop",
+  "sha256": "01ecf48a5fa6bfb915db9b61f988e49d22ec3d7b44bf3155b2ace2c572697937",
   "win_version": "1.9.51",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.51/Mochi-and-Friends-v1.9.51-win-x64.exe",
   "win_sha256": "aa2c79fb6bfb525ffa3c724643fba55949bb171fb5431b89287998d6cdbdbbe2"
