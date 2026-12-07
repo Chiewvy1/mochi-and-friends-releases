@@ -1,11 +1,11 @@
 {
-  "version": "1.9.56",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.56/Mochi-and-Friends-v1.9.56.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.56/Mochi-and-Friends-v1.9.56.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.56/Mochi-and-Friends-v1.9.56.dmg",
-  "notes": "Aurelia and The President new 4x art; new Tung Chae walk",
-  "release_notes": "Aurelia and The President new 4x art; new Tung Chae walk",
-  "sha256": "a84f81248279b8e38635cb3aae2fba423e528dee5447e99c369b68cfb627dfa8",
+  "version": "1.9.57",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.57/Mochi-and-Friends-v1.9.57.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.57/Mochi-and-Friends-v1.9.57.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.57/Mochi-and-Friends-v1.9.57.dmg",
+  "notes": "New pet Frisla; all items redrawn in 4x pixel style",
+  "release_notes": "New pet Frisla; all items redrawn in 4x pixel style",
+  "sha256": "fb5435854871a2d1a08a1e7285824da20173a9ba74bfa12bac8bbfed2f3bc8d8",
   "win_version": "1.9.51",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.51/Mochi-and-Friends-v1.9.51-win-x64.exe",
   "win_sha256": "aa2c79fb6bfb525ffa3c724643fba55949bb171fb5431b89287998d6cdbdbbe2"
