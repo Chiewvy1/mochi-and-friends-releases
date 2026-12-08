@@ -1,11 +1,11 @@
 {
-  "version": "1.9.69",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.69/Mochi-and-Friends-v1.9.69.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.69/Mochi-and-Friends-v1.9.69.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.69/Mochi-and-Friends-v1.9.69.dmg",
-  "notes": "Welcome screen with Google sign-in (beta); More menu shows last sync",
-  "release_notes": "Welcome screen with Google sign-in (beta); More menu shows last sync",
-  "sha256": "ab025643f933f06aa7eb0c081236fe5661827cca474c6c4187de72c0f5b50c26",
+  "version": "1.9.70",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.70/Mochi-and-Friends-v1.9.70.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.70/Mochi-and-Friends-v1.9.70.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.70/Mochi-and-Friends-v1.9.70.dmg",
+  "notes": "Companion slots; cloud status; shop preview spacing",
+  "release_notes": "Companion slots; cloud status; shop preview spacing",
+  "sha256": "6236ae795d853b6e223f8d0f31ca3afbec10cef15fa024ed6e73ee92d4a6754b",
   "win_version": "1.9.69",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.69/Mochi-and-Friends-v1.9.69-win-x64.exe",
   "win_sha256": "a1cfa68aab828b283da820174c9cb1bf270876586281b8b88dc0a56449798bdc"
