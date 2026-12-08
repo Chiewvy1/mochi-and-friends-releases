@@ -1,11 +1,11 @@
 {
-  "version": "1.9.67",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.67/Mochi-and-Friends-v1.9.67.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.67/Mochi-and-Friends-v1.9.67.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.67/Mochi-and-Friends-v1.9.67.dmg",
-  "notes": "Fix HUD ghost trails; companions same size as your pet",
-  "release_notes": "Fix HUD ghost trails; companions same size as your pet",
-  "sha256": "7748aea5c5a05a263796a1ccc4b7b07ca2cfe3fa05257f9602eab20d8efaced6",
+  "version": "1.9.68",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.68/Mochi-and-Friends-v1.9.68.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.68/Mochi-and-Friends-v1.9.68.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.68/Mochi-and-Friends-v1.9.68.dmg",
+  "notes": "Cloud save: sign in with Google to keep your pets on every computer",
+  "release_notes": "Cloud save: sign in with Google to keep your pets on every computer",
+  "sha256": "ee9c2e716f72e2ae944588ec975ee52c46f8d671c8abfa4663f1d1fd0bc16397",
   "win_version": "1.9.67",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.67/Mochi-and-Friends-v1.9.67-win-x64.exe",
   "win_sha256": "b218e13390e52d91d6183f73dba223e52dffb7e8c6c1f76bd9911fa28503cff9"
