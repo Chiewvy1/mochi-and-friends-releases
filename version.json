@@ -1,11 +1,11 @@
 {
-  "version": "1.9.65",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.65/Mochi-and-Friends-v1.9.65.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.65/Mochi-and-Friends-v1.9.65.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.65/Mochi-and-Friends-v1.9.65.dmg",
-  "notes": "Companions use your pet names and run as fast as your pet",
-  "release_notes": "Companions use your pet names and run as fast as your pet",
-  "sha256": "ca2662e95cc41402ac91dad74013dc20fab4bc4ea3022b9f81a78948b1766228",
+  "version": "1.9.66",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.66/Mochi-and-Friends-v1.9.66.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.66/Mochi-and-Friends-v1.9.66.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.66/Mochi-and-Friends-v1.9.66.dmg",
+  "notes": "New dryer; human items for Aurelia, Melline, Frisla and Loona",
+  "release_notes": "New dryer; human items for Aurelia, Melline, Frisla and Loona",
+  "sha256": "567bd7990a5ee2872fb2ac15ef2864ded2ea01724a7225db635bb31e77d55bd7",
   "win_version": "1.9.51",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.51/Mochi-and-Friends-v1.9.51-win-x64.exe",
   "win_sha256": "aa2c79fb6bfb525ffa3c724643fba55949bb171fb5431b89287998d6cdbdbbe2"
