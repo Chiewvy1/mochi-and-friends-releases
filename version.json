@@ -1,11 +1,11 @@
 {
-  "version": "1.9.68",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.68/Mochi-and-Friends-v1.9.68.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.68/Mochi-and-Friends-v1.9.68.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.68/Mochi-and-Friends-v1.9.68.dmg",
-  "notes": "Cloud save: sign in with Google to keep your pets on every computer",
-  "release_notes": "Cloud save: sign in with Google to keep your pets on every computer",
-  "sha256": "ee9c2e716f72e2ae944588ec975ee52c46f8d671c8abfa4663f1d1fd0bc16397",
+  "version": "1.9.69",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.69/Mochi-and-Friends-v1.9.69.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.69/Mochi-and-Friends-v1.9.69.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.69/Mochi-and-Friends-v1.9.69.dmg",
+  "notes": "Welcome screen with Google sign-in (beta); More menu shows last sync",
+  "release_notes": "Welcome screen with Google sign-in (beta); More menu shows last sync",
+  "sha256": "ab025643f933f06aa7eb0c081236fe5661827cca474c6c4187de72c0f5b50c26",
   "win_version": "1.9.68",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.68/Mochi-and-Friends-v1.9.68-win-x64.exe",
   "win_sha256": "0b976f50588ebc3bc0a183e624a2145aa45ef555920c8ff3b65225e954682162"
