@@ -1,11 +1,11 @@
 {
-  "version": "1.9.74",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.74/Mochi-and-Friends-v1.9.74.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.74/Mochi-and-Friends-v1.9.74.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.74/Mochi-and-Friends-v1.9.74.dmg",
-  "notes": "Required auto-updates; cloud save after redeeming; codes can expire",
-  "release_notes": "Required auto-updates; cloud save after redeeming; codes can expire",
-  "sha256": "b97a81e7fb305f9b6b15203f2466901ff9fe9090522c61e56ccf7b58dc1bc47f",
+  "version": "1.9.75",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.75/Mochi-and-Friends-v1.9.75.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.75/Mochi-and-Friends-v1.9.75.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.75/Mochi-and-Friends-v1.9.75.dmg",
+  "notes": "Invite-only beta sign-in; brighter Sunken Ship",
+  "release_notes": "Invite-only beta sign-in; brighter Sunken Ship",
+  "sha256": "16e4a660837496bfc61c4f59383b299851307a23612eaad6be06a5b2745870a5",
   "win_version": "1.9.74",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.74/Mochi-and-Friends-v1.9.74-win-x64.exe",
   "win_sha256": "06b4e20d8ddeb7fe48d8a726cbb34e8432b59061d3e22530b7a3d56cd8903309"
