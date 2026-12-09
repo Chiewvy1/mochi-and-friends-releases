@@ -1,11 +1,11 @@
 {
-  "version": "1.9.76",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.76/Mochi-and-Friends-v1.9.76.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.76/Mochi-and-Friends-v1.9.76.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.76/Mochi-and-Friends-v1.9.76.dmg",
-  "notes": "Grab and pet only on the pet itself",
-  "release_notes": "Grab and pet only on the pet itself",
-  "sha256": "864659d25c2e3c573cab900e437f6cfc6f92229a09f450bf363422a692a11138",
+  "version": "1.9.77",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.77/Mochi-and-Friends-v1.9.77.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.77/Mochi-and-Friends-v1.9.77.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.77/Mochi-and-Friends-v1.9.77.dmg",
+  "notes": "Fuji and Tokyo beds, HD bed switch, time-only sync label, grab pet via bed",
+  "release_notes": "Fuji and Tokyo beds, HD bed switch, time-only sync label, grab pet via bed",
+  "sha256": "a5d793ba0cdd3396809cbee5df0eb412c355a25eaec4104c82f5acdc94898c9a",
   "win_version": "1.9.76",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.76/Mochi-and-Friends-v1.9.76-win-x64.exe",
   "win_sha256": "97311f48a1dc6538ac91c5cce93b818fed854381f23ae81fb1c930c61cabf112"
