@@ -1,11 +1,11 @@
 {
-  "version": "1.9.81",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.81/Mochi-and-Friends-v1.9.81.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.81/Mochi-and-Friends-v1.9.81.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.81/Mochi-and-Friends-v1.9.81.dmg",
-  "notes": "Paste works in Redeem code; copied code fills in automatically",
-  "release_notes": "Paste works in Redeem code; copied code fills in automatically",
-  "sha256": "245a684b85df7f31d33471e3e3baf1a8dcd9b5be779dca82367446ed25562403",
+  "version": "1.9.82",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.82/Mochi-and-Friends-v1.9.82.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.82/Mochi-and-Friends-v1.9.82.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.82/Mochi-and-Friends-v1.9.82.dmg",
+  "notes": "Shop: big live bed preview with your pet asleep in it",
+  "release_notes": "Shop: big live bed preview with your pet asleep in it",
+  "sha256": "b650ed35d2ca1ec8f869dc0175f1959bad88b48819d5b50d749454c2457471b7",
   "win_version": "1.9.81",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.81/Mochi-and-Friends-v1.9.81-win-x64.exe",
   "win_sha256": "94c2bd4605d1a1d1b64ed4a1605804f6ac94d7f42c69c21fac25b98b5e2e20aa"
