@@ -1,11 +1,11 @@
 {
-  "version": "1.9.78",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.78/Mochi-and-Friends-v1.9.78.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.78/Mochi-and-Friends-v1.9.78.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.78/Mochi-and-Friends-v1.9.78.dmg",
-  "notes": "Loona: new adult and master walk",
-  "release_notes": "Loona: new adult and master walk",
-  "sha256": "c22eef11c2691564632c4bc6ca89f492dcce0d44916387be4b5a8ab6e57e49fd",
+  "version": "1.9.79",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.79/Mochi-and-Friends-v1.9.79.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.79/Mochi-and-Friends-v1.9.79.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.79/Mochi-and-Friends-v1.9.79.dmg",
+  "notes": "Fix left-facing flicker; steadier walking",
+  "release_notes": "Fix left-facing flicker; steadier walking",
+  "sha256": "dfe60c005959f2b92af1bb46889227bc882bb95d94c6e4fecaa47f1f9b1d6a03",
   "win_version": "1.9.78",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.78/Mochi-and-Friends-v1.9.78-win-x64.exe",
   "win_sha256": "28031c15cc0bb6906e5f83b16e0f2fbcac53127f1bc699aadce7d5425e124255"
