@@ -1,11 +1,11 @@
 {
-  "version": "1.9.79",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.79/Mochi-and-Friends-v1.9.79.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.79/Mochi-and-Friends-v1.9.79.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.79/Mochi-and-Friends-v1.9.79.dmg",
-  "notes": "Fix left-facing flicker; steadier walking",
-  "release_notes": "Fix left-facing flicker; steadier walking",
-  "sha256": "dfe60c005959f2b92af1bb46889227bc882bb95d94c6e4fecaa47f1f9b1d6a03",
+  "version": "1.9.80",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.80/Mochi-and-Friends-v1.9.80.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.80/Mochi-and-Friends-v1.9.80.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.80/Mochi-and-Friends-v1.9.80.dmg",
+  "notes": "Loona: walk matches her look and size",
+  "release_notes": "Loona: walk matches her look and size",
+  "sha256": "4250136147d76af02cf42853811106b2feaeeb4aca98924558070abd23d233c8",
   "win_version": "1.9.79",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.79/Mochi-and-Friends-v1.9.79-win-x64.exe",
   "win_sha256": "442af798ae4b1cd4df3f9fdce54c59c0271597b4cd2ba4d6883b5b856505502a"
