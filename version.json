@@ -1,11 +1,11 @@
 {
-  "version": "1.9.72",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.72/Mochi-and-Friends-v1.9.72.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.72/Mochi-and-Friends-v1.9.72.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.72/Mochi-and-Friends-v1.9.72.dmg",
-  "notes": "Sakura Grove bed (500 coins)",
-  "release_notes": "Sakura Grove bed (500 coins)",
-  "sha256": "37aa39692afb341bcc639a6dbd807d0fad7c75c3521344e352e1d86623553e83",
+  "version": "1.9.73",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.73/Mochi-and-Friends-v1.9.73.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.73/Mochi-and-Friends-v1.9.73.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.73/Mochi-and-Friends-v1.9.73.dmg",
+  "notes": "Redeem codes now work once for everyone",
+  "release_notes": "Redeem codes now work once for everyone",
+  "sha256": "f30ab20417b93eadbcf7164a5eafe21dbea440fdd08eb600b616fab5cb0e3c09",
   "win_version": "1.9.72",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.72/Mochi-and-Friends-v1.9.72-win-x64.exe",
   "win_sha256": "304f8c8c59d275c71f1e2e0c137bcec8ef538138f09c5460ad9bb319b3298063"
