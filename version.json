@@ -1,11 +1,11 @@
 {
-  "version": "1.9.75",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.75/Mochi-and-Friends-v1.9.75.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.75/Mochi-and-Friends-v1.9.75.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.75/Mochi-and-Friends-v1.9.75.dmg",
-  "notes": "Invite-only beta sign-in; brighter Sunken Ship",
-  "release_notes": "Invite-only beta sign-in; brighter Sunken Ship",
-  "sha256": "16e4a660837496bfc61c4f59383b299851307a23612eaad6be06a5b2745870a5",
+  "version": "1.9.76",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.76/Mochi-and-Friends-v1.9.76.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.76/Mochi-and-Friends-v1.9.76.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.76/Mochi-and-Friends-v1.9.76.dmg",
+  "notes": "Grab and pet only on the pet itself",
+  "release_notes": "Grab and pet only on the pet itself",
+  "sha256": "864659d25c2e3c573cab900e437f6cfc6f92229a09f450bf363422a692a11138",
   "win_version": "1.9.75",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.75/Mochi-and-Friends-v1.9.75-win-x64.exe",
   "win_sha256": "f1a3024f915a6c13d207f8d6d9d1cad4d7cd6d8c67200edef6dded1071ed77ef"
