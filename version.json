@@ -1,11 +1,11 @@
 {
-  "version": "1.9.80",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.80/Mochi-and-Friends-v1.9.80.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.80/Mochi-and-Friends-v1.9.80.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.80/Mochi-and-Friends-v1.9.80.dmg",
-  "notes": "Loona: walk matches her look and size",
-  "release_notes": "Loona: walk matches her look and size",
-  "sha256": "4250136147d76af02cf42853811106b2feaeeb4aca98924558070abd23d233c8",
+  "version": "1.9.81",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.81/Mochi-and-Friends-v1.9.81.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.81/Mochi-and-Friends-v1.9.81.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.81/Mochi-and-Friends-v1.9.81.dmg",
+  "notes": "Paste works in Redeem code; copied code fills in automatically",
+  "release_notes": "Paste works in Redeem code; copied code fills in automatically",
+  "sha256": "245a684b85df7f31d33471e3e3baf1a8dcd9b5be779dca82367446ed25562403",
   "win_version": "1.9.80",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.80/Mochi-and-Friends-v1.9.80-win-x64.exe",
   "win_sha256": "93cf639b212ca2d9263ad26a3ace7f604e78bc86aa55129d4936ba36020a601c"
