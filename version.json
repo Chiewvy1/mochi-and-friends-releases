@@ -1,11 +1,11 @@
 {
-  "version": "1.9.73",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.73/Mochi-and-Friends-v1.9.73.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.73/Mochi-and-Friends-v1.9.73.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.73/Mochi-and-Friends-v1.9.73.dmg",
-  "notes": "Redeem codes now work once for everyone",
-  "release_notes": "Redeem codes now work once for everyone",
-  "sha256": "f30ab20417b93eadbcf7164a5eafe21dbea440fdd08eb600b616fab5cb0e3c09",
+  "version": "1.9.74",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.74/Mochi-and-Friends-v1.9.74.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.74/Mochi-and-Friends-v1.9.74.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.74/Mochi-and-Friends-v1.9.74.dmg",
+  "notes": "Required auto-updates; cloud save after redeeming; codes can expire",
+  "release_notes": "Required auto-updates; cloud save after redeeming; codes can expire",
+  "sha256": "b97a81e7fb305f9b6b15203f2466901ff9fe9090522c61e56ccf7b58dc1bc47f",
   "win_version": "1.9.73",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.73/Mochi-and-Friends-v1.9.73-win-x64.exe",
   "win_sha256": "6ad6eecaad60ac9f7ac301a643fbf4b656fd36f563365e7a5c16f3b853f32ff8"
