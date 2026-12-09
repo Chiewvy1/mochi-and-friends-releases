@@ -1,11 +1,11 @@
 {
-  "version": "1.9.82",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.82/Mochi-and-Friends-v1.9.82.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.82/Mochi-and-Friends-v1.9.82.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.82/Mochi-and-Friends-v1.9.82.dmg",
-  "notes": "Shop: big live bed preview with your pet asleep in it",
-  "release_notes": "Shop: big live bed preview with your pet asleep in it",
-  "sha256": "b650ed35d2ca1ec8f869dc0175f1959bad88b48819d5b50d749454c2457471b7",
+  "version": "1.9.83",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.83/Mochi-and-Friends-v1.9.83.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.83/Mochi-and-Friends-v1.9.83.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.83/Mochi-and-Friends-v1.9.83.dmg",
+  "notes": "200 lines per pet; pets stop to talk",
+  "release_notes": "200 lines per pet; pets stop to talk",
+  "sha256": "9f2ad820d8f9625df2c4425a785ffae8864ea22f013cbe9129b3f626c8fb1e63",
   "win_version": "1.9.82",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.82/Mochi-and-Friends-v1.9.82-win-x64.exe",
   "win_sha256": "220e46d3c709bb0fed4b23b26c83e3d2901d6074d0efb3f4057eaea4ad506894"
