@@ -6,7 +6,7 @@
   "notes": "200 lines per pet; pets stop to talk",
   "release_notes": "200 lines per pet; pets stop to talk",
   "sha256": "9f2ad820d8f9625df2c4425a785ffae8864ea22f013cbe9129b3f626c8fb1e63",
-  "win_version": "1.9.82",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.82/Mochi-and-Friends-v1.9.82-win-x64.exe",
-  "win_sha256": "220e46d3c709bb0fed4b23b26c83e3d2901d6074d0efb3f4057eaea4ad506894"
+  "win_version": "1.9.83",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.83/Mochi-and-Friends-v1.9.83-win-x64.exe",
+  "win_sha256": "c036caeba8cd70952842595bfb116ded0a366b00c9c6fe52fde1e9495e902617"
 }
