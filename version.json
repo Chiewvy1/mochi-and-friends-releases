@@ -6,7 +6,7 @@
   "notes": "Required auto-updates; cloud save after redeeming; codes can expire",
   "release_notes": "Required auto-updates; cloud save after redeeming; codes can expire",
   "sha256": "b97a81e7fb305f9b6b15203f2466901ff9fe9090522c61e56ccf7b58dc1bc47f",
-  "win_version": "1.9.73",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.73/Mochi-and-Friends-v1.9.73-win-x64.exe",
-  "win_sha256": "6ad6eecaad60ac9f7ac301a643fbf4b656fd36f563365e7a5c16f3b853f32ff8"
+  "win_version": "1.9.74",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.74/Mochi-and-Friends-v1.9.74-win-x64.exe",
+  "win_sha256": "06b4e20d8ddeb7fe48d8a726cbb34e8432b59061d3e22530b7a3d56cd8903309"
 }
