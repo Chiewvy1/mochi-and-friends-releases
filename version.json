@@ -6,7 +6,7 @@
   "notes": "Grab and pet only on the pet itself",
   "release_notes": "Grab and pet only on the pet itself",
   "sha256": "864659d25c2e3c573cab900e437f6cfc6f92229a09f450bf363422a692a11138",
-  "win_version": "1.9.75",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.75/Mochi-and-Friends-v1.9.75-win-x64.exe",
-  "win_sha256": "f1a3024f915a6c13d207f8d6d9d1cad4d7cd6d8c67200edef6dded1071ed77ef"
+  "win_version": "1.9.76",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.76/Mochi-and-Friends-v1.9.76-win-x64.exe",
+  "win_sha256": "97311f48a1dc6538ac91c5cce93b818fed854381f23ae81fb1c930c61cabf112"
 }
