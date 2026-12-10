@@ -6,7 +6,7 @@
   "notes": "Fix Mac crash on launch when not signed in",
   "release_notes": "Fix Mac crash on launch when not signed in",
   "sha256": "198955f80571209b33cf0127545bd8ef08e3d0cfbcb45f515a0fed29277d7987",
-  "win_version": "1.9.83",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.83/Mochi-and-Friends-v1.9.83-win-x64.exe",
-  "win_sha256": "c036caeba8cd70952842595bfb116ded0a366b00c9c6fe52fde1e9495e902617"
+  "win_version": "1.9.84",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.84/Mochi-and-Friends-v1.9.84-win-x64.exe",
+  "win_sha256": "3e5da72d67dac95af6fef9847594008563de44abdc259f107e07aef3eb4e2a4f"
 }
