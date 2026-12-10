@@ -6,7 +6,7 @@
   "notes": "Coin codes can be locked to one account",
   "release_notes": "Coin codes can be locked to one account",
   "sha256": "f48ab8f32dbff6d2637a2c988cf6ae592227091f4d0d4ea52bbd7324bcb14206",
-  "win_version": "1.9.84",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.84/Mochi-and-Friends-v1.9.84-win-x64.exe",
-  "win_sha256": "3e5da72d67dac95af6fef9847594008563de44abdc259f107e07aef3eb4e2a4f"
+  "win_version": "1.9.85",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.85/Mochi-and-Friends-v1.9.85-win-x64.exe",
+  "win_sha256": "3ae1305b9fdd63811aa7a8d544b48dd73a6977193939a27a941a275e15418bc9"
 }
