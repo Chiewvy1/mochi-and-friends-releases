@@ -1,14 +1,14 @@
 {
-  "version": "1.9.87",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.87/Mochi-and-Friends-v1.9.87.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.87/Mochi-and-Friends-v1.9.87.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.87/Mochi-and-Friends-v1.9.87.dmg",
-  "notes": "Settings panel, privacy notice and cloud data delete, signed updates, lower memory use",
-  "release_notes": "Settings panel, privacy notice and cloud data delete, signed updates, lower memory use",
-  "sha256": "ce0ce6bf877eb5ba1d86f2e6e5bb118cdc25ce0d6f18d0a497a053c8c1e712ff",
+  "version": "1.9.88",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.88/Mochi-and-Friends-v1.9.88.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.88/Mochi-and-Friends-v1.9.88.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.88/Mochi-and-Friends-v1.9.88.dmg",
+  "notes": "Double-click pet to show the hidden menu, redeem messages in the Redeem window, Privacy on sign-in screen, Pakin dialogue, bar expands in its corner, update check every 6 hours",
+  "release_notes": "Double-click pet to show the hidden menu, redeem messages in the Redeem window, Privacy on sign-in screen, Pakin dialogue, bar expands in its corner, update check every 6 hours",
+  "sha256": "ab5fa27a0eed062de2e663bc54ab1a4b4a8bfe4d31b411953f34a14296d85516",
   "win_version": "1.9.87",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.87/Mochi-and-Friends-v1.9.87-win-x64.exe",
   "win_sha256": "65afa9306b9248bae49e875352b98f8ebab291d42c62a26c224bc08a2c2f12bf",
-  "mac_sig": "lG1b5f1AmMxk3V59TDzZ3whtvrukoQ1wAgGq4Ih9EwtPLLe+AM2tdptzpNGC+HhC8SA2dOFK5f/pypPnXoN0Ww==",
+  "mac_sig": "HvGZl4NubPyxYdbP5rci89NK7PY1upDMyk9ZzxYqBJdUbekQk/2b4VZtMxpf3F3RhrLKlaxNiarqpe2yzuazHA==",
   "win_sig": "8eYaSQdkL88oVZKdB2eu2DYqWGzF1RyAMNeuAtxTqV3JtUiUmspHkZeLvcHOSNVl2BV18f+U90j+bT7CiNDUXg=="
 }
