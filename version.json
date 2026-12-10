@@ -6,9 +6,8 @@
   "notes": "New pet Happy, a calico cat with 200 Thai lines",
   "release_notes": "New pet Happy, a calico cat with 200 Thai lines",
   "sha256": "640adeea98892242150081f1db4dfb28e5d36aa890e7e1614ada7ddefe368129",
-  "win_version": "1.9.88",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.88/Mochi-and-Friends-v1.9.88-win-x64.exe",
-  "win_sha256": "f28f675b4313943d809551ea784fd58b1dd2b1e1fc729393352b355d0dcfd8bc",
-  "mac_sig": "FYSd5gO21lBJLi0zRYUJMdP8efDOrSVrrcXRbg1HFB5fI637Ro4WFWDvzjtaVpEoJomicxjqr91iXoOC/zy3Vg==",
-  "win_sig": "mM1MH1Sn09Zslf0dgTv+heAVVVDhpMZT4Y2hdSlkPINUAmA3MB0nlAmZ6BITZjWAOtput5u5ZZfWDIu4KFZGJw=="
+  "win_version": "1.9.89",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.89/Mochi-and-Friends-v1.9.89-win-x64.exe",
+  "win_sha256": "286603fb442edbadde73f6bc16decb9464c28ee0b4a5043a9453d2f74318ed45",
+  "mac_sig": "FYSd5gO21lBJLi0zRYUJMdP8efDOrSVrrcXRbg1HFB5fI637Ro4WFWDvzjtaVpEoJomicxjqr91iXoOC/zy3Vg=="
 }
