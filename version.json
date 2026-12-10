@@ -6,8 +6,8 @@
   "notes": "Settings panel, privacy notice and cloud data delete, signed updates, lower memory use",
   "release_notes": "Settings panel, privacy notice and cloud data delete, signed updates, lower memory use",
   "sha256": "ce0ce6bf877eb5ba1d86f2e6e5bb118cdc25ce0d6f18d0a497a053c8c1e712ff",
-  "win_version": "1.9.86",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.86/Mochi-and-Friends-v1.9.86-win-x64.exe",
-  "win_sha256": "0a9a83b700e5cd2e539055382b2a25d10a7bd29d61202ff6839aff55aad6df77",
+  "win_version": "1.9.87",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.87/Mochi-and-Friends-v1.9.87-win-x64.exe",
+  "win_sha256": "65afa9306b9248bae49e875352b98f8ebab291d42c62a26c224bc08a2c2f12bf",
   "mac_sig": "lG1b5f1AmMxk3V59TDzZ3whtvrukoQ1wAgGq4Ih9EwtPLLe+AM2tdptzpNGC+HhC8SA2dOFK5f/pypPnXoN0Ww=="
 }
