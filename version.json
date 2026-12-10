@@ -9,5 +9,6 @@
   "win_version": "1.9.87",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.87/Mochi-and-Friends-v1.9.87-win-x64.exe",
   "win_sha256": "65afa9306b9248bae49e875352b98f8ebab291d42c62a26c224bc08a2c2f12bf",
-  "mac_sig": "lG1b5f1AmMxk3V59TDzZ3whtvrukoQ1wAgGq4Ih9EwtPLLe+AM2tdptzpNGC+HhC8SA2dOFK5f/pypPnXoN0Ww=="
+  "mac_sig": "lG1b5f1AmMxk3V59TDzZ3whtvrukoQ1wAgGq4Ih9EwtPLLe+AM2tdptzpNGC+HhC8SA2dOFK5f/pypPnXoN0Ww==",
+  "win_sig": "8eYaSQdkL88oVZKdB2eu2DYqWGzF1RyAMNeuAtxTqV3JtUiUmspHkZeLvcHOSNVl2BV18f+U90j+bT7CiNDUXg=="
 }
