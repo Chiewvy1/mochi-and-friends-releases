@@ -1,11 +1,11 @@
 {
-  "version": "1.9.84",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.84/Mochi-and-Friends-v1.9.84.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.84/Mochi-and-Friends-v1.9.84.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.84/Mochi-and-Friends-v1.9.84.dmg",
-  "notes": "Fix Mac crash on launch when not signed in",
-  "release_notes": "Fix Mac crash on launch when not signed in",
-  "sha256": "198955f80571209b33cf0127545bd8ef08e3d0cfbcb45f515a0fed29277d7987",
+  "version": "1.9.85",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.85/Mochi-and-Friends-v1.9.85.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.85/Mochi-and-Friends-v1.9.85.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.85/Mochi-and-Friends-v1.9.85.dmg",
+  "notes": "Coin codes can be locked to one account",
+  "release_notes": "Coin codes can be locked to one account",
+  "sha256": "f48ab8f32dbff6d2637a2c988cf6ae592227091f4d0d4ea52bbd7324bcb14206",
   "win_version": "1.9.84",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.84/Mochi-and-Friends-v1.9.84-win-x64.exe",
   "win_sha256": "3e5da72d67dac95af6fef9847594008563de44abdc259f107e07aef3eb4e2a4f"
