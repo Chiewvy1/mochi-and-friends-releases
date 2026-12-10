@@ -1,11 +1,11 @@
 {
-  "version": "1.9.85",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.85/Mochi-and-Friends-v1.9.85.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.85/Mochi-and-Friends-v1.9.85.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.85/Mochi-and-Friends-v1.9.85.dmg",
-  "notes": "Coin codes can be locked to one account",
-  "release_notes": "Coin codes can be locked to one account",
-  "sha256": "f48ab8f32dbff6d2637a2c988cf6ae592227091f4d0d4ea52bbd7324bcb14206",
+  "version": "1.9.86",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.86/Mochi-and-Friends-v1.9.86.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.86/Mochi-and-Friends-v1.9.86.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.86/Mochi-and-Friends-v1.9.86.dmg",
+  "notes": "New coin and care icons, hide-menu eye button, simpler menu bar and tray menu, HD beds in More, Windows drag fix",
+  "release_notes": "New coin and care icons, hide-menu eye button, simpler menu bar and tray menu, HD beds in More, Windows drag fix",
+  "sha256": "f6dd44c0e62bf856cf2882afe3df972622da1a3d52b5d3adcf37812eecdb12ef",
   "win_version": "1.9.85",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.9.85/Mochi-and-Friends-v1.9.85-win-x64.exe",
   "win_sha256": "3ae1305b9fdd63811aa7a8d544b48dd73a6977193939a27a941a275e15418bc9"
