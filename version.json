@@ -6,9 +6,8 @@
   "notes": "Daily reward: day 7 lucky wheel and a 30-login Wisteria Cafe bed",
   "release_notes": "Daily reward: day 7 lucky wheel and a 30-login Wisteria Cafe bed",
   "sha256": "48000ed5465e59102ff4d24bf87c83f1b3ce7255e88bf89e1dcc8c4cc5131025",
-  "win_version": "1.10.2",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.2/Mochi-and-Friends-v1.10.2-win-x64.exe",
-  "win_sha256": "37cd7e50dcebdb408b17ec3f96f08652133839323d19901428c34f82c53163a8",
-  "mac_sig": "Dh92GnY/wum4bsbqnalsmcLZgoVnqMk6SjQXT48Fq51QQey83HYaP5x9LbZuxUIBfqD6lVZGhM74GpidK3DqXg==",
-  "win_sig": "EnrmMbxvlg+y7ZOInbqTHbx3clOMuyDeGRIXEiOePNre1oYpudz5uXZCKrOIQKS7KOdm5RJz5N+MD8kxZQAoCw=="
+  "win_version": "1.10.3",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.3/Mochi-and-Friends-v1.10.3-win-x64.exe",
+  "win_sha256": "40ef00792393527c525e271a8daca8e8240fafc0957febf302833b3876449a40",
+  "mac_sig": "Dh92GnY/wum4bsbqnalsmcLZgoVnqMk6SjQXT48Fq51QQey83HYaP5x9LbZuxUIBfqD6lVZGhM74GpidK3DqXg=="
 }
