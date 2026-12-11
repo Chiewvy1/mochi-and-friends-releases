@@ -1,14 +1,14 @@
 {
-  "version": "1.10.4",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.4/Mochi-and-Friends-v1.10.4.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.4/Mochi-and-Friends-v1.10.4.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.4/Mochi-and-Friends-v1.10.4.dmg",
-  "notes": "Lucky wheel: sparkles, confetti and a jackpot celebration when you win",
-  "release_notes": "Lucky wheel: sparkles, confetti and a jackpot celebration when you win",
-  "sha256": "0514a6a77361996b996cdf860fdc2cd4d70a21f8f0adc2ad96d3b23104c44675",
+  "version": "1.10.5",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.5/Mochi-and-Friends-v1.10.5.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.5/Mochi-and-Friends-v1.10.5.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.5/Mochi-and-Friends-v1.10.5.dmg",
+  "notes": "Daily reward: try the Wisteria Cafe bed with your pet, anti-cheat for streak and spins, wheel fixes",
+  "release_notes": "Daily reward: try the Wisteria Cafe bed with your pet, anti-cheat for streak and spins, wheel fixes",
+  "sha256": "251e3bd76e6f5618523596ccb38f4555731e04ee9bfc3f20e1730e0a24874368",
   "win_version": "1.10.4",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.4/Mochi-and-Friends-v1.10.4-win-x64.exe",
   "win_sha256": "add68fcbea4cf63ab7636efc20e2b0b5bcfd40f5883436ed2520852fb231407b",
-  "mac_sig": "enlhmWU4uDrRtB5FTF5Hybce7bNZoUWY3X/AeJfDoPdFKZBzcYzZxAkjpw8OhXakyY64Z6176PPtXV7ogqGHUg==",
+  "mac_sig": "p1Ec9Wt58q/AOmgkJfokgnAZo3cFyIW2DZQjp+171ms6iBEMFMtwSgZB5xW7+4s4E2JKnsfAe/4jTkfFutKocA==",
   "win_sig": "HdqJp4WzVt8+s6mlRtn5xVdMeXt2eyMeX2VgVoUy1hOjHNGna53tBohww/FGD9M6/3Bj4ePKCFub1wyyPZ1cSw=="
 }
