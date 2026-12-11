@@ -1,14 +1,14 @@
 {
-  "version": "1.10.3",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.3/Mochi-and-Friends-v1.10.3.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.3/Mochi-and-Friends-v1.10.3.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.3/Mochi-and-Friends-v1.10.3.dmg",
-  "notes": "Daily reward: day 7 lucky wheel and a 30-login Wisteria Cafe bed",
-  "release_notes": "Daily reward: day 7 lucky wheel and a 30-login Wisteria Cafe bed",
-  "sha256": "48000ed5465e59102ff4d24bf87c83f1b3ce7255e88bf89e1dcc8c4cc5131025",
+  "version": "1.10.4",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.4/Mochi-and-Friends-v1.10.4.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.4/Mochi-and-Friends-v1.10.4.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.4/Mochi-and-Friends-v1.10.4.dmg",
+  "notes": "Lucky wheel: sparkles, confetti and a jackpot celebration when you win",
+  "release_notes": "Lucky wheel: sparkles, confetti and a jackpot celebration when you win",
+  "sha256": "0514a6a77361996b996cdf860fdc2cd4d70a21f8f0adc2ad96d3b23104c44675",
   "win_version": "1.10.3",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.3/Mochi-and-Friends-v1.10.3-win-x64.exe",
   "win_sha256": "40ef00792393527c525e271a8daca8e8240fafc0957febf302833b3876449a40",
-  "mac_sig": "Dh92GnY/wum4bsbqnalsmcLZgoVnqMk6SjQXT48Fq51QQey83HYaP5x9LbZuxUIBfqD6lVZGhM74GpidK3DqXg==",
+  "mac_sig": "enlhmWU4uDrRtB5FTF5Hybce7bNZoUWY3X/AeJfDoPdFKZBzcYzZxAkjpw8OhXakyY64Z6176PPtXV7ogqGHUg==",
   "win_sig": "IwmmhIvFZRpn7vePF9mVF821W5Swf7apzcRlyQ0HNWH9hda8UqBibX8WeiJXZ856eEdProTww7I1YtMUAnBF1w=="
 }
