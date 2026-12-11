@@ -6,9 +6,8 @@
   "notes": "Lucky wheel: sparkles, confetti and a jackpot celebration when you win",
   "release_notes": "Lucky wheel: sparkles, confetti and a jackpot celebration when you win",
   "sha256": "0514a6a77361996b996cdf860fdc2cd4d70a21f8f0adc2ad96d3b23104c44675",
-  "win_version": "1.10.3",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.3/Mochi-and-Friends-v1.10.3-win-x64.exe",
-  "win_sha256": "40ef00792393527c525e271a8daca8e8240fafc0957febf302833b3876449a40",
-  "mac_sig": "enlhmWU4uDrRtB5FTF5Hybce7bNZoUWY3X/AeJfDoPdFKZBzcYzZxAkjpw8OhXakyY64Z6176PPtXV7ogqGHUg==",
-  "win_sig": "IwmmhIvFZRpn7vePF9mVF821W5Swf7apzcRlyQ0HNWH9hda8UqBibX8WeiJXZ856eEdProTww7I1YtMUAnBF1w=="
+  "win_version": "1.10.4",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.4/Mochi-and-Friends-v1.10.4-win-x64.exe",
+  "win_sha256": "add68fcbea4cf63ab7636efc20e2b0b5bcfd40f5883436ed2520852fb231407b",
+  "mac_sig": "enlhmWU4uDrRtB5FTF5Hybce7bNZoUWY3X/AeJfDoPdFKZBzcYzZxAkjpw8OhXakyY64Z6176PPtXV7ogqGHUg=="
 }
