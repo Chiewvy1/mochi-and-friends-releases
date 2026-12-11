@@ -6,9 +6,8 @@
   "notes": "Daily reward: try the Wisteria Cafe bed with your pet, anti-cheat for streak and spins, wheel fixes",
   "release_notes": "Daily reward: try the Wisteria Cafe bed with your pet, anti-cheat for streak and spins, wheel fixes",
   "sha256": "251e3bd76e6f5618523596ccb38f4555731e04ee9bfc3f20e1730e0a24874368",
-  "win_version": "1.10.4",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.4/Mochi-and-Friends-v1.10.4-win-x64.exe",
-  "win_sha256": "add68fcbea4cf63ab7636efc20e2b0b5bcfd40f5883436ed2520852fb231407b",
-  "mac_sig": "p1Ec9Wt58q/AOmgkJfokgnAZo3cFyIW2DZQjp+171ms6iBEMFMtwSgZB5xW7+4s4E2JKnsfAe/4jTkfFutKocA==",
-  "win_sig": "HdqJp4WzVt8+s6mlRtn5xVdMeXt2eyMeX2VgVoUy1hOjHNGna53tBohww/FGD9M6/3Bj4ePKCFub1wyyPZ1cSw=="
+  "win_version": "1.10.5",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.5/Mochi-and-Friends-v1.10.5-win-x64.exe",
+  "win_sha256": "5ee5211cca74143f4bb079ad770bdcb03ebe04fdf78e6566192f4d2e2c32d2ad",
+  "mac_sig": "p1Ec9Wt58q/AOmgkJfokgnAZo3cFyIW2DZQjp+171ms6iBEMFMtwSgZB5xW7+4s4E2JKnsfAe/4jTkfFutKocA=="
 }
