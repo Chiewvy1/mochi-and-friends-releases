@@ -1,14 +1,14 @@
 {
-  "version": "1.10.0",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.0/Mochi-and-Friends-v1.10.0.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.0/Mochi-and-Friends-v1.10.0.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.0/Mochi-and-Friends-v1.10.0.dmg",
-  "notes": "Settings: Talk time, choose how long your pet's words stay on screen (3-20 s)",
-  "release_notes": "Settings: Talk time, choose how long your pet's words stay on screen (3-20 s)",
-  "sha256": "bc76b57edc18fb6f2928ef9f8cfaab4f89c8be2e28a6b235e699d25e86d0d71d",
+  "version": "1.10.1",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.1/Mochi-and-Friends-v1.10.1.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.1/Mochi-and-Friends-v1.10.1.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.1/Mochi-and-Friends-v1.10.1.dmg",
+  "notes": "Daily login reward: 7-day streak, gift box and a free Phoenix Feather every 20 logins",
+  "release_notes": "Daily login reward: 7-day streak, gift box and a free Phoenix Feather every 20 logins",
+  "sha256": "20ae439254369787d1fc3677ad26ce42a90acb29ff62694a76d1c4fd04553a8b",
   "win_version": "1.10.0",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.0/Mochi-and-Friends-v1.10.0-win-x64.exe",
   "win_sha256": "b9877b0d21a699239d73a647d821d202d832cb5e66c49fecfe6420a9347bbb32",
-  "mac_sig": "c2bjddwoPf6vJDadu72+Ghn4bH/FpxaMjBXObrN2UBV4H2oN5AhoUoeF1kv7OEcqoAKfckTUZi97h3tePVmvSw==",
+  "mac_sig": "6WFNTqarsiompVHxrxyBCeaBo396iarEZqzs6UlNfI/zHk8hjVpb3R8KksrTuT23JTHD5osSTN6gILD/8LsgEw==",
   "win_sig": "yzMlbpopk4Yf+SSqPSxlHwY5awBa6npgi4pjZJrfzPovjojFrkdoAkxG0/C/7mXag54hS2MIlAfK8Xpxrw9DFw=="
 }
