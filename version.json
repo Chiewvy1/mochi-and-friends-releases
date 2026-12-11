@@ -6,9 +6,8 @@
   "notes": "Daily reward: 📅 button to check today's status, first reward right after updating",
   "release_notes": "Daily reward: 📅 button to check today's status, first reward right after updating",
   "sha256": "31ed409b76d1c986c59cb6612278cb9feea4e42b7d1dff816fdeec995b9e07fb",
-  "win_version": "1.10.1",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.1/Mochi-and-Friends-v1.10.1-win-x64.exe",
-  "win_sha256": "a20c6b63247d07469faef8ede34db145c981e8c5d6a21452dc40cf73d2acd19e",
-  "mac_sig": "orD9ksI3yWSso2XSJQixAIJY8IGZpfVHo1cw3nwBvJKoC7diPCz2oUhFZaEqvAf5R9OjliA4WSy9Kla1wy5JZw==",
-  "win_sig": "n+0gAsg4rCL8Q5f8DKTnEOIElwAlF7t+XcQ1vS3RyVQbzH6Zz3TMnez8ILVwzz2yaVW0gDhjxDIIdgX8+aTL0w=="
+  "win_version": "1.10.2",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.2/Mochi-and-Friends-v1.10.2-win-x64.exe",
+  "win_sha256": "37cd7e50dcebdb408b17ec3f96f08652133839323d19901428c34f82c53163a8",
+  "mac_sig": "orD9ksI3yWSso2XSJQixAIJY8IGZpfVHo1cw3nwBvJKoC7diPCz2oUhFZaEqvAf5R9OjliA4WSy9Kla1wy5JZw=="
 }
