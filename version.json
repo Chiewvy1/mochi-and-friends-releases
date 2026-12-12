@@ -6,9 +6,8 @@
   "notes": "New bed: Sunflower Hollow",
   "release_notes": "New bed: Sunflower Hollow",
   "sha256": "c528c8e70e7a2fbc4f617bcd5b1c8c41a1e89cfb706def56418f0957cfb8eff5",
-  "win_version": "1.10.5",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.5/Mochi-and-Friends-v1.10.5-win-x64.exe",
-  "win_sha256": "5ee5211cca74143f4bb079ad770bdcb03ebe04fdf78e6566192f4d2e2c32d2ad",
-  "mac_sig": "Qn67uA37ayA+oUm6JmKyIU0109h9ayi8G/OglzS6hu5aJ3dNazxkDUIg3aHt7EuO8BoxpoD0DDHzITzffv/KQg==",
-  "win_sig": "MI2yNwGrT9f1a5hGev2p1THET9rzTaIwPHvXP5shfBEkjFETZmUJJvLoaqCKIAsfr6g2Jn/xNlc1xaphOunbPg=="
+  "win_version": "1.10.6",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.6/Mochi-and-Friends-v1.10.6-win-x64.exe",
+  "win_sha256": "221ac1dca91befd3fed310046dd62fb97cd80fe8cb87f0257b66ed67784d21db",
+  "mac_sig": "Qn67uA37ayA+oUm6JmKyIU0109h9ayi8G/OglzS6hu5aJ3dNazxkDUIg3aHt7EuO8BoxpoD0DDHzITzffv/KQg=="
 }
