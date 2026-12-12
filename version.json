@@ -1,14 +1,14 @@
 {
-  "version": "1.10.6",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.6/Mochi-and-Friends-v1.10.6.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.6/Mochi-and-Friends-v1.10.6.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.6/Mochi-and-Friends-v1.10.6.dmg",
-  "notes": "New bed: Sunflower Hollow",
-  "release_notes": "New bed: Sunflower Hollow",
-  "sha256": "c528c8e70e7a2fbc4f617bcd5b1c8c41a1e89cfb706def56418f0957cfb8eff5",
+  "version": "1.10.7",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.7/Mochi-and-Friends-v1.10.7.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.7/Mochi-and-Friends-v1.10.7.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.7/Mochi-and-Friends-v1.10.7.dmg",
+  "notes": "Pakin redrawn: new art in every form, new sleep and sprint, fuller tails",
+  "release_notes": "Pakin redrawn: new art in every form, new sleep and sprint, fuller tails",
+  "sha256": "0054b761c388acd607f9313e2d0b6847eec9d55029d075f4c4a6c5f5a5d2918f",
   "win_version": "1.10.6",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.6/Mochi-and-Friends-v1.10.6-win-x64.exe",
   "win_sha256": "221ac1dca91befd3fed310046dd62fb97cd80fe8cb87f0257b66ed67784d21db",
-  "mac_sig": "Qn67uA37ayA+oUm6JmKyIU0109h9ayi8G/OglzS6hu5aJ3dNazxkDUIg3aHt7EuO8BoxpoD0DDHzITzffv/KQg==",
+  "mac_sig": "wEAjI6z5+Fh4X8Gst8qZkxEMBHiLc3eVBecPWBl77GKx0O/rdBN0yyo8swOC+dfX9cqKrXAI3LSfzGcKrqxjTQ==",
   "win_sig": "vyMgfLuoC4IMR3BnbL40F+e4Pq1oKGv6xjJxZ8sdE8Qhwdj2poqUENMzMGdueaQWghNJ6ZdWgnlsFc8PBAINFA=="
 }
