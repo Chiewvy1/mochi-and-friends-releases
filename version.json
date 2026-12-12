@@ -3,12 +3,12 @@
   "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.8/Mochi-and-Friends-v1.10.8.dmg",
   "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.8/Mochi-and-Friends-v1.10.8.dmg",
   "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.8/Mochi-and-Friends-v1.10.8.dmg",
-  "notes": "New bed: Blossom Bubble Nook (600 coins) · Everyone coin codes · The app updates itself before claiming a code",
-  "release_notes": "New bed: Blossom Bubble Nook (600 coins) · Everyone coin codes · The app updates itself before claiming a code",
-  "sha256": "d58223fd4ec608b08e904bdfe6491a58b93ae8b63e69e8f3335db570ca3dcfc6",
+  "notes": "New beds: Reindeer Snuggles (free) and Blossom Bubble Nook (600 coins) · Everyone coin codes · The app updates itself before claiming a code",
+  "release_notes": "New beds: Reindeer Snuggles (free) and Blossom Bubble Nook (600 coins) · Everyone coin codes · The app updates itself before claiming a code",
+  "sha256": "304921159093f6d96532a43f22df2a26ff7eb932370cd7de9f96e233339b2746",
   "win_version": "1.10.8",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.8/Mochi-and-Friends-v1.10.8-win-x64.exe",
   "win_sha256": "1b1c6b599f0ce0e8d715a605c384e3f3297ecd81b196c74bb81804e5b75760d8",
-  "mac_sig": "TjxzC1EqUdVoxZ2ZeO2JzgVWwLN+T5BpQN78upUDL+RazL3TToEB0okKcX1cHRRWkfkSZ7PS+W1qwnBTB8IAXg==",
+  "mac_sig": "0cX3mz4JRDwPNOws2zOttY+eakMym7PmPgh3EQ0zjtms9tFBVp7Otqjsxq838iJw7U3fAPSSDe2mjshARknOqA==",
   "win_sig": "20LxSEaL14DwdRSIo4C8LF/YScedVQnLCq/0p8YsRIZbyMlsy+0HRDMNBW5lzCMzj4BwNmFR90VXdZ1Ydj9vYw=="
 }
