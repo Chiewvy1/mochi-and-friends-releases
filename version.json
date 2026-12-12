@@ -1,14 +1,14 @@
 {
-  "version": "1.10.7",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.7/Mochi-and-Friends-v1.10.7.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.7/Mochi-and-Friends-v1.10.7.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.7/Mochi-and-Friends-v1.10.7.dmg",
-  "notes": "Pakin redrawn: new art in every form, new sleep and sprint, fuller tails",
-  "release_notes": "Pakin redrawn: new art in every form, new sleep and sprint, fuller tails",
-  "sha256": "0054b761c388acd607f9313e2d0b6847eec9d55029d075f4c4a6c5f5a5d2918f",
+  "version": "1.10.8",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.8/Mochi-and-Friends-v1.10.8.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.8/Mochi-and-Friends-v1.10.8.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.8/Mochi-and-Friends-v1.10.8.dmg",
+  "notes": "New bed: Blossom Bubble Nook (600 coins) · Everyone coin codes · The app updates itself before claiming a code",
+  "release_notes": "New bed: Blossom Bubble Nook (600 coins) · Everyone coin codes · The app updates itself before claiming a code",
+  "sha256": "d58223fd4ec608b08e904bdfe6491a58b93ae8b63e69e8f3335db570ca3dcfc6",
   "win_version": "1.10.7",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.7/Mochi-and-Friends-v1.10.7-win-x64.exe",
   "win_sha256": "767ff72076e3600f49ba5955c86e3b367cb878620f30df4f624b99da1276419d",
-  "mac_sig": "wEAjI6z5+Fh4X8Gst8qZkxEMBHiLc3eVBecPWBl77GKx0O/rdBN0yyo8swOC+dfX9cqKrXAI3LSfzGcKrqxjTQ==",
+  "mac_sig": "TjxzC1EqUdVoxZ2ZeO2JzgVWwLN+T5BpQN78upUDL+RazL3TToEB0okKcX1cHRRWkfkSZ7PS+W1qwnBTB8IAXg==",
   "win_sig": "kHo76bemKRd3yfRK9/nMx9U/nowaBAHFpOiK3aWEwoE3Bd2QXHcnmhgfBgns3M0c5cK7+waxoaikBciva/lbwA=="
 }
