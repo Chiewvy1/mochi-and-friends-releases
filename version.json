@@ -6,9 +6,8 @@
   "notes": "New bed: Blossom Bubble Nook (600 coins) · Everyone coin codes · The app updates itself before claiming a code",
   "release_notes": "New bed: Blossom Bubble Nook (600 coins) · Everyone coin codes · The app updates itself before claiming a code",
   "sha256": "d58223fd4ec608b08e904bdfe6491a58b93ae8b63e69e8f3335db570ca3dcfc6",
-  "win_version": "1.10.7",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.7/Mochi-and-Friends-v1.10.7-win-x64.exe",
-  "win_sha256": "767ff72076e3600f49ba5955c86e3b367cb878620f30df4f624b99da1276419d",
-  "mac_sig": "TjxzC1EqUdVoxZ2ZeO2JzgVWwLN+T5BpQN78upUDL+RazL3TToEB0okKcX1cHRRWkfkSZ7PS+W1qwnBTB8IAXg==",
-  "win_sig": "kHo76bemKRd3yfRK9/nMx9U/nowaBAHFpOiK3aWEwoE3Bd2QXHcnmhgfBgns3M0c5cK7+waxoaikBciva/lbwA=="
+  "win_version": "1.10.8",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.8/Mochi-and-Friends-v1.10.8-win-x64.exe",
+  "win_sha256": "1b1c6b599f0ce0e8d715a605c384e3f3297ecd81b196c74bb81804e5b75760d8",
+  "mac_sig": "TjxzC1EqUdVoxZ2ZeO2JzgVWwLN+T5BpQN78upUDL+RazL3TToEB0okKcX1cHRRWkfkSZ7PS+W1qwnBTB8IAXg=="
 }
