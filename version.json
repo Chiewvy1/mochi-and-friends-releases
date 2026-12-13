@@ -1,14 +1,14 @@
 {
-  "version": "1.10.9",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.9/Mochi-and-Friends-v1.10.9.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.9/Mochi-and-Friends-v1.10.9.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.9/Mochi-and-Friends-v1.10.9.dmg",
-  "notes": "Pets fit better in every bed · Melline master sleeps curled up",
-  "release_notes": "Pets fit better in every bed · Melline master sleeps curled up",
-  "sha256": "682b42c7705fef323456b9774d8a9e7eedec44fa36a420b3df4344e2a45f8c7a",
+  "version": "1.10.10",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.10/Mochi-and-Friends-v1.10.10.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.10/Mochi-and-Friends-v1.10.10.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.10/Mochi-and-Friends-v1.10.10.dmg",
+  "notes": "New in the shop: Void Umbrella (Misc, 300 coins)",
+  "release_notes": "New in the shop: Void Umbrella (Misc, 300 coins)",
+  "sha256": "45834c3acd876663dcfc99a7d8a1435fd8cb688aeb30a2473aa73312ba6f176a",
   "win_version": "1.10.9",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.9/Mochi-and-Friends-v1.10.9-win-x64.exe",
   "win_sha256": "d194ac850337db6fb607074468413cbb98cdd257ac8b9ff184750612bfa0ba7a",
-  "mac_sig": "DZXMCiO0iJBmXzRhV1tn9qGNFR+URF5r9gK4lvBQOGzZk+MrMOp1B2T914ViNZjFRk3g1Gr38tEXiNPzTaIptA==",
+  "mac_sig": "DRr4y8pXqd2Q4eH99YYaZiEPmFpXRsyC4ttOTJy8ZwmUFyDUvVAE9LVlVXbjaBa87EjztkG8ERoIJ/gydA0Zmw==",
   "win_sig": "KvVep1icqoboMRPy/7Vbr8zHyw25R/QpH6urf7ygmC0tJO4Me1+oJsBooRVsyFUsUel3NyAjb1oLAQTtiS4dpA=="
 }
