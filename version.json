@@ -1,14 +1,14 @@
 {
-  "version": "1.10.8",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.8/Mochi-and-Friends-v1.10.8.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.8/Mochi-and-Friends-v1.10.8.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.8/Mochi-and-Friends-v1.10.8.dmg",
-  "notes": "New beds: Reindeer Snuggles (free) and Blossom Bubble Nook (600 coins) · Everyone coin codes · The app updates itself before claiming a code",
-  "release_notes": "New beds: Reindeer Snuggles (free) and Blossom Bubble Nook (600 coins) · Everyone coin codes · The app updates itself before claiming a code",
-  "sha256": "304921159093f6d96532a43f22df2a26ff7eb932370cd7de9f96e233339b2746",
+  "version": "1.10.9",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.9/Mochi-and-Friends-v1.10.9.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.9/Mochi-and-Friends-v1.10.9.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.9/Mochi-and-Friends-v1.10.9.dmg",
+  "notes": "Pets fit better in every bed · Melline master sleeps curled up",
+  "release_notes": "Pets fit better in every bed · Melline master sleeps curled up",
+  "sha256": "682b42c7705fef323456b9774d8a9e7eedec44fa36a420b3df4344e2a45f8c7a",
   "win_version": "1.10.8",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.8/Mochi-and-Friends-v1.10.8-win-x64.exe",
   "win_sha256": "e54a7024b471b8c07bc910b97b07004995e7815e8123c6a81c8edbcc931ca8d2",
-  "mac_sig": "0cX3mz4JRDwPNOws2zOttY+eakMym7PmPgh3EQ0zjtms9tFBVp7Otqjsxq838iJw7U3fAPSSDe2mjshARknOqA==",
+  "mac_sig": "DZXMCiO0iJBmXzRhV1tn9qGNFR+URF5r9gK4lvBQOGzZk+MrMOp1B2T914ViNZjFRk3g1Gr38tEXiNPzTaIptA==",
   "win_sig": "nwjDSvF13aHpUKQhRoYMIEv7bewxXvN80E+fi2+Eh12oqMqDBgT+lRtMVHZgv/WVCH6ezm+XYYo6Y3pPy+HLeA=="
 }
