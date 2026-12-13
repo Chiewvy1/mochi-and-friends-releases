@@ -6,9 +6,8 @@
   "notes": "New in Misc: Sleigh Bells · Wear accessories from Inventory · ‹ › to browse items · Void Umbrella now floats behind your pet",
   "release_notes": "New in Misc: Sleigh Bells · Wear accessories from Inventory · ‹ › to browse items · Void Umbrella now floats behind your pet",
   "sha256": "f037fa40c67899eea81f9932ec6d128f9228cd46d254d331e6aa9b13d7293948",
-  "win_version": "1.10.10",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.10/Mochi-and-Friends-v1.10.10-win-x64.exe",
-  "win_sha256": "4b166dde2087f4deccab98b229e4babcd673045eeb80647ebc520770e6b7b72b",
-  "mac_sig": "zezDOK45UE0Lg4bzAZpUKDB+NyyrRQWgFKbOEhLnXdxUKZ1tuQxsZtlHEEOuduvxfWlPO9QZ9myhKkcf5SFIAw==",
-  "win_sig": "+CeKaszglAS9+V96fzAI6ARm6cqeb5v6c8z1o7UuPKsCj/DMTg1D5ZvxRkBPoePclHkLsvFQ35HqJ++m6Qk62Q=="
+  "win_version": "1.10.11",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.11/Mochi-and-Friends-v1.10.11-win-x64.exe",
+  "win_sha256": "20ec11691eba6a00e116368f97c5a8823d86554c7281503bb57bcf5950e1f697",
+  "mac_sig": "zezDOK45UE0Lg4bzAZpUKDB+NyyrRQWgFKbOEhLnXdxUKZ1tuQxsZtlHEEOuduvxfWlPO9QZ9myhKkcf5SFIAw=="
 }
