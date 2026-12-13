@@ -1,14 +1,14 @@
 {
-  "version": "1.10.11",
-  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.11/Mochi-and-Friends-v1.10.11.dmg",
-  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.11/Mochi-and-Friends-v1.10.11.dmg",
-  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.11/Mochi-and-Friends-v1.10.11.dmg",
-  "notes": "New in Misc: Sleigh Bells · Wear accessories from Inventory · ‹ › to browse items · Void Umbrella now floats behind your pet",
-  "release_notes": "New in Misc: Sleigh Bells · Wear accessories from Inventory · ‹ › to browse items · Void Umbrella now floats behind your pet",
-  "sha256": "f037fa40c67899eea81f9932ec6d128f9228cd46d254d331e6aa9b13d7293948",
+  "version": "1.10.12",
+  "url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.12/Mochi-and-Friends-v1.10.12.dmg",
+  "download_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.12/Mochi-and-Friends-v1.10.12.dmg",
+  "dmg_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.12/Mochi-and-Friends-v1.10.12.dmg",
+  "notes": "Sleigh Bells: Santa flies lower, just above your pet",
+  "release_notes": "Sleigh Bells: Santa flies lower, just above your pet",
+  "sha256": "35df1cdcc52f43e54396e45554c3e7cf6157187cceb34bcbdfa032dcf2bf85a7",
   "win_version": "1.10.11",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.11/Mochi-and-Friends-v1.10.11-win-x64.exe",
   "win_sha256": "20ec11691eba6a00e116368f97c5a8823d86554c7281503bb57bcf5950e1f697",
-  "mac_sig": "zezDOK45UE0Lg4bzAZpUKDB+NyyrRQWgFKbOEhLnXdxUKZ1tuQxsZtlHEEOuduvxfWlPO9QZ9myhKkcf5SFIAw==",
+  "mac_sig": "Dwu5pMbgnHVZclY8KDwSc78ri021fnC0NxswwKu4hTxeIuXhHJgRk5Lob6Vdqdo0f0hrNs3MyzimaEiCx07JrQ==",
   "win_sig": "7ckAEBQyl6CdMRI19fOoN0MZ4G4bNzivOzDdmH3c5uDwoUsgXejP0OzDjDOZ5OT8P0OMl6EmJwgpDMtkrLnrRA=="
 }
