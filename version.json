@@ -9,5 +9,6 @@
   "win_version": "1.10.12",
   "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.12/Mochi-and-Friends-v1.10.12-win-x64.exe",
   "win_sha256": "370263553dec57397c8cfb0dab4cfc37b2b51a6bd427fc4cfcabbcb82a19bce0",
-  "mac_sig": "Dwu5pMbgnHVZclY8KDwSc78ri021fnC0NxswwKu4hTxeIuXhHJgRk5Lob6Vdqdo0f0hrNs3MyzimaEiCx07JrQ=="
+  "mac_sig": "Dwu5pMbgnHVZclY8KDwSc78ri021fnC0NxswwKu4hTxeIuXhHJgRk5Lob6Vdqdo0f0hrNs3MyzimaEiCx07JrQ==",
+  "win_sig": "149MuyQes61IH9bFZXx9oABArxF1WC0Qlg697Jg6qJ7vlA7Z18K62Q2SrP8LzubtpT19iGD+rINIOExg4/n+/Q=="
 }
