@@ -6,9 +6,8 @@
   "notes": "Pakin fits better in Blossom Bubble Nook, Forest and Sakura Grove",
   "release_notes": "Pakin fits better in Blossom Bubble Nook, Forest and Sakura Grove",
   "sha256": "ae008737129b2e85d568f9fd809a79468d3793ccada5897ad10d5e3a59a9100b",
-  "win_version": "1.10.13",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.13/Mochi-and-Friends-v1.10.13-win-x64.exe",
-  "win_sha256": "fb0fe2c202bfd96376eced514057b067d3253cb334df5922a9d8f0f4e514e18d",
-  "mac_sig": "AQ0LL99GqU40QQNqvD6LlUoZio0OU7ZBeOKhVS0TBVfX5T82gdAjz0204lYGI3If1OEkqNk3K5MOZINbsFJlxw==",
-  "win_sig": "1IeDkFtWAKWcfeF8PuwZs47xLa1q1W4aG//NdcPQfgFfxFqFlQ9Q9DXpJjOMiqIcWllxLVMjheFgSZj2po62bw=="
+  "win_version": "1.10.14",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.14/Mochi-and-Friends-v1.10.14-win-x64.exe",
+  "win_sha256": "793d1605252f883e5ba45885208fecfecc42333daffea2c5b6d21140a5094d6a",
+  "mac_sig": "AQ0LL99GqU40QQNqvD6LlUoZio0OU7ZBeOKhVS0TBVfX5T82gdAjz0204lYGI3If1OEkqNk3K5MOZINbsFJlxw=="
 }
