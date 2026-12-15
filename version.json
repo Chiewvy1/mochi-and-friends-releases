@@ -6,9 +6,8 @@
   "notes": "New pet Yuki · Aurora Castle bed · Companions talk and join in · Tired pets go to bed by themselves · Pakin sleeps belly-up · What's new window",
   "release_notes": "New pet Yuki · Aurora Castle bed · Companions talk and join in · Tired pets go to bed by themselves · Pakin sleeps belly-up · What's new window",
   "sha256": "0bf90e8ef4dd92c53ff5c9f5b19e34f0705d24b5c70847d9521dd28070d26b52",
-  "win_version": "1.10.12",
-  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.12/Mochi-and-Friends-v1.10.12-win-x64.exe",
-  "win_sha256": "370263553dec57397c8cfb0dab4cfc37b2b51a6bd427fc4cfcabbcb82a19bce0",
-  "mac_sig": "QRE3e7RSPwNXQt+3bF30hmeolXeg5m0DFn/E8k8sz1UPGt4Nccq+NOhTsDiR43ROG2yvCngy13Y727QULnA43A==",
-  "win_sig": "149MuyQes61IH9bFZXx9oABArxF1WC0Qlg697Jg6qJ7vlA7Z18K62Q2SrP8LzubtpT19iGD+rINIOExg4/n+/Q=="
+  "win_version": "1.10.13",
+  "win_url": "https://github.com/Chiewvy1/mochi-and-friends-releases/releases/download/v1.10.13/Mochi-and-Friends-v1.10.13-win-x64.exe",
+  "win_sha256": "fb0fe2c202bfd96376eced514057b067d3253cb334df5922a9d8f0f4e514e18d",
+  "mac_sig": "QRE3e7RSPwNXQt+3bF30hmeolXeg5m0DFn/E8k8sz1UPGt4Nccq+NOhTsDiR43ROG2yvCngy13Y727QULnA43A=="
 }
